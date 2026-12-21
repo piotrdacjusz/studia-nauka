@@ -18,6 +18,30 @@
   "klucz": "gw/r1"
  },
  {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "1. Rodzaje rysunków, przekrój i rzut",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r1.html",
+  "klucz": "rysunek/r1"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "1. Przepis, zasada, norma i najsłabsze ogniwo",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b1.html",
+  "klucz": "bhp/b1"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "1. Slajd, który działa — zasady projektowania",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t1.html",
+  "klucz": "ti/t1"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "1. Źródła prawa i ustawa o prawie autorskim",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o1.html",
+  "klucz": "owi/o1"
+ },
+ {
   "przedmiot": "Matematyka I",
   "tytul": "2. Skrócona metoda zero-jedynkowa",
   "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m2.html",
@@ -34,6 +58,30 @@
   "tytul": "2. Kreska jest płaszczyzną",
   "url": "https://piotrdacjusz.github.io/gw-nauka/#r2",
   "klucz": "gw/r2"
+ },
+ {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "2. Oznaczenia materiałów (szrafury) i dokładność oznaczeń",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r2.html",
+  "klucz": "rysunek/r2"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "2. Obowiązki pracownika i kierownika",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b2.html",
+  "klucz": "bhp/b2"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "2. PowerPoint, Prezi, Canva — co do czego",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t2.html",
+  "klucz": "ti/t2"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "2. Utwór: co jest chronione, a co nie",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o2.html",
+  "klucz": "owi/o2"
  },
  {
   "przedmiot": "Matematyka I",
@@ -54,6 +102,30 @@
   "klucz": "gw/r3"
  },
  {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "3. Otwory, drzwi i okna na rzucie",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r3.html",
+  "klucz": "rysunek/r3"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "3. Ryzyko zawodowe, badania lekarskie, szkolenia i chemia",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b3.html",
+  "klucz": "bhp/b3"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "3. Wystąpienie: przygotowanie, głos, publiczność",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t3.html",
+  "klucz": "ti/t3"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "3. Opracowanie i inspiracja",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o3.html",
+  "klucz": "owi/o3"
+ },
+ {
   "przedmiot": "Matematyka I",
   "tytul": "4. Własności relacji",
   "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m4.html",
@@ -70,6 +142,30 @@
   "tytul": "4. Przebicie prostej z bryłą",
   "url": "https://piotrdacjusz.github.io/gw-nauka/#r4",
   "klucz": "gw/r4"
+ },
+ {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "4. Schody, spadki, kondygnacje i poziomy",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r4.html",
+  "klucz": "rysunek/r4"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "4. Pomieszczenia pracy w liczbach i ochrona ppoż.",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b4.html",
+  "klucz": "bhp/b4"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "4. Netykieta, fake newsy, weryfikacja informacji",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t4.html",
+  "klucz": "ti/t4"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "4. Kto jest twórcą: współtwórcy, pracownicy, studenci",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o4.html",
+  "klucz": "owi/o4"
  },
  {
   "przedmiot": "Matematyka I",
@@ -90,6 +186,30 @@
   "klucz": "gw/r5"
  },
  {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "5. Odnośniki, osie, numeracja i pismo techniczne",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r5.html",
+  "klucz": "rysunek/r5"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "5. Maszyny: CE na blasze, WE na papierze, osłony",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b5.html",
+  "klucz": "bhp/b5"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "5. Prawo autorskie i licencje",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t5.html",
+  "klucz": "ti/t5"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "5. Prawa osobiste i prawa majątkowe",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o5.html",
+  "klucz": "owi/o5"
+ },
+ {
   "przedmiot": "Matematyka I",
   "tytul": "6. Granica ciągu",
   "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m6.html",
@@ -106,6 +226,30 @@
   "tytul": "6. Widoczność",
   "url": "https://piotrdacjusz.github.io/gw-nauka/#r6",
   "klucz": "gw/r6"
+ },
+ {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "6. Arkusz: formaty, ramka, tabliczka, składanie",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r6.html",
+  "klucz": "rysunek/r6"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "6. Plac budowy: zawiadomienie, strefa, wykopy, prąd",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b6.html",
+  "klucz": "bhp/b6"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "6. Hasła, menedżer haseł i 2FA",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t6.html",
+  "klucz": "ti/t6"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "6. Dozwolony użytek",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o6.html",
+  "klucz": "owi/o6"
  },
  {
   "przedmiot": "Matematyka I",
@@ -126,6 +270,30 @@
   "klucz": "gw/r7"
  },
  {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "7. Linie: rodzaje i grubości",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r7.html",
+  "klucz": "rysunek/r7"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "7. Praca na wysokości, poręcze, szelki, rusztowania",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b7.html",
+  "klucz": "bhp/b7"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "7. Phishing i socjotechnika",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t7.html",
+  "klucz": "ti/t7"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "7. Czas trwania praw i domena publiczna",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o7.html",
+  "klucz": "owi/o7"
+ },
+ {
   "przedmiot": "Matematyka I",
   "tytul": "8. Pochodna: definicja, styczna, wzory",
   "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m8.html",
@@ -144,6 +312,30 @@
   "klucz": "gw/r8"
  },
  {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "8. AutoCAD: start, mysz, snapy, jednostki",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r8.html",
+  "klucz": "rysunek/r8"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "8. Wypadek przy pracy: cztery elementy i rodzaje",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b8.html",
+  "klucz": "bhp/b8"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "8. Malware, kopie zapasowe, reagowanie na incydent",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t8.html",
+  "klucz": "ti/t8"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "8. Umowy: przeniesienie praw, licencja, projekt domu",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o8.html",
+  "klucz": "owi/o8"
+ },
+ {
   "przedmiot": "Matematyka I",
   "tytul": "9. Pochodna iloczynu, ilorazu i funkcji złożonej",
   "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m9.html",
@@ -160,5 +352,59 @@
   "tytul": "9. Kolokwium 20.12 — wariant 2",
   "url": "https://piotrdacjusz.github.io/gw-nauka/#r9",
   "klucz": "gw/r9"
+ },
+ {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "9. AutoCAD: polilinia, kreskowanie, modyfikacje",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r9.html",
+  "klucz": "rysunek/r9"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "9. Postępowanie powypadkowe krok po kroku",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b9.html",
+  "klucz": "bhp/b9"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "9. RODO i prywatność",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t9.html",
+  "klucz": "ti/t9"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "9. Umowa o utwór: termin, wady, odstąpienie",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o9.html",
+  "klucz": "owi/o9"
+ },
+ {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "10. AutoCAD: warstwy, typy linii, style tekstu",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r10.html",
+  "klucz": "rysunek/r10"
+ },
+ {
+  "przedmiot": "BHP i ergonomia",
+  "tytul": "10. Ergonomia i stanowisko przy komputerze",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b10.html",
+  "klucz": "bhp/b10"
+ },
+ {
+  "przedmiot": "Technologie informacyjne",
+  "tytul": "10. Sztuczna inteligencja: jak działa i jakie narzędzia",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t10.html",
+  "klucz": "ti/t10"
+ },
+ {
+  "przedmiot": "Ochrona własności intelektualnej",
+  "tytul": "10. Naruszenia: roszczenia, kary, wizerunek",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o10.html",
+  "klucz": "owi/o10"
+ },
+ {
+  "przedmiot": "Rysunek techniczny I",
+  "tytul": "11. Wymiarowanie",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r11.html",
+  "klucz": "rysunek/r11"
  }
 ]

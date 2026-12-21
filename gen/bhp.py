@@ -1,0 +1,330 @@
+"""BHP i ergonomia (ULT, sem. 1, prowadzący: inspektor pracy) — treść 10 lekcji.
+
+Bez rachunku: kroki = case krok po kroku, zadania = pytania testowe ABCD (litera + jedno zdanie dlaczego).
+Liczby tylko te, które padły na zajęciach (pigułki przedmioty/bhp/zjazd-*.md, transkrypcje bhp-2026-*-teams-*).
+Wycinki: klucz „bhp-<id>” do wideo.json (Drive), YouTube: yt_dane w lekcji.
+"""
+
+META = dict(slug="bhp", nazwa="BHP i ergonomia", opis="semestr 1, inspektor pracy · test 30 pytań ABCD, 30 min",
+            stopka="Test zaliczeniowy: 30 pytań jednokrotnego wyboru, 30 minut; pytania „bez zmian” (grupa je ma). "
+                   "Przed testem: przeczytać wykłady i rozporządzenie z 6.02.2003 o BHP przy robotach budowlanych.")
+
+K, BH, ZN, ZO = "Case krok po kroku", "Typowe pułapki", "Pytania testowe ABCD", "Odpowiedz skrótem „1B 2A”, potem otwórz uzasadnienie."
+W = lambda t: f'<p class="wz">{t}</p>'
+NAGL = dict(kroki_naglowek=K, bledy_naglowek=BH, zadania_naglowek=ZN, zadania_opis=ZO)
+
+LEKCJE = [
+dict(
+ id="b1", tytul="Przepis, zasada, norma i najsłabsze ogniwo",
+ zajecia="wykład 4.10",
+ problem="Test zaczyna się od fundamentu: co jest obowiązkowe, co tylko zalecane i dlaczego wypadki zdarzają się nawet przy dobrym sprzęcie. Jeśli pomylisz przepis z normą, pomylisz połowę odpowiedzi „kto musi”.",
+ teoria="""<p>Bezpieczeństwo pracy to zawsze trzy elementy: <b>technika, organizacja i ludzie</b>. Możesz mieć nowe maszyny, nadzór i koordynatora, a na końcu łańcucha i tak stoi człowiek — <b>najsłabsze ogniwo</b>. Większość wypadków to błąd czynnika ludzkiego; w procesie karnym nazywa się to <b>działaniem lub zaniechaniem</b>, niedopełnieniem albo przekroczeniem obowiązków.</p>
+<p><b>Przepis</b> to reguła usankcjonowana prawem — wynika z ustawy albo rozporządzenia. <b>Zasada</b> to przyjęty sposób działania, który nie musi być nigdzie zapisany (przykład z zajęć: po schodach wchodzimy przodem). W hierarchii <b>przepis stoi wyżej niż zasada</b>. <b>Norma</b> (np. dla rusztowań) dla użytkownika jest co do zasady <b>zalecana</b>; obowiązkowa jest dla <b>producentów maszyn i urządzeń</b>.</p>
+<p>Podstawą jest Kodeks pracy: prawo do bezpiecznych i higienicznych warunków pracy to jedna z podstawowych zasad prawa pracy. Z zewnątrz pilnuje Państwowa Inspekcja Pracy (prowadzący jest inspektorem), higieny — Państwowa Inspekcja Sanitarna, a samej budowy i jej konstrukcji — powiatowy inspektor nadzoru budowlanego. <b>Ryzyko zawodowe</b> weszło do Polski w 1996 r.: ocena ma być rzetelnym dokumentem, który pracownicy znają i <b>podpisują</b>, bo po wypadku wszystko „rozkłada się na czynniki pierwsze”.</p>""",
+ zapamietaj="<ul><li>technika · organizacja · ludzie — człowiek to najsłabsze ogniwo</li><li>przepis &gt; zasada</li><li>norma: zalecana dla użytkownika, obowiązkowa dla producenta</li><li>błąd człowieka w języku karnym: działanie / zaniechanie</li><li>ryzyko zawodowe w Polsce od 1996 r., ocena z podpisem pracownika</li></ul>",
+ przyklad="Twój pracownik wnosi worek kleju tyłem po schodach klatki, potyka się i łamie rękę. Inspektor pyta, co zawiodło. Rozłóż to tak, jak zrobi to on.",
+ kroki=[
+  ("<b>Krok 1. Technika.</b> Czy schody, oświetlenie i poręcz były sprawne?", W('stan techniczny miejsca → <i class="n">technika</i>')),
+  ("<b>Krok 2. Organizacja.</b> Kto zlecił noszenie, ile ważył worek, czy był ktoś do pomocy, czy był nadzór?", W('polecenie i nadzór → <i class="n">organizacja</i>')),
+  ("<b>Krok 3. Ludzie.</b> Wchodzenie tyłem łamie <b>zasadę</b> (przodem), choć żaden przepis tego wprost nie zapisuje.", W('zachowanie pracownika → <i class="n">ludzie</i>, łamanie zasady')),
+  ("<b>Krok 4. Dokumenty.</b> Pierwsze pytanie inspektora: czy jest ocena ryzyka z podpisem pracownika?", W('<i class="n">ocena ryzyka zawodowego podpisana</i> — albo jej brak')),
+  ("<b>Wniosek.</b> Jeśli zabrakło nadzoru albo dokumentu, to zaniechanie po stronie firmy, nie tylko „pech” pracownika.", W('<i class="n">działanie lub zaniechanie</i> — tak to nazwie postępowanie')),
+ ],
+ bledy=["„Norma jest obowiązkowa jak przepis” — dla użytkownika co do zasady jest zalecana.",
+        "Zasada wyżej niż przepis — odwrotnie.",
+        "Ocena ryzyka trzymana w szufladzie bez podpisów pracowników — po wypadku to pierwszy dowód przeciw firmie."],
+ pytania=[("Jakie trzy elementy zawsze składają się na bezpieczeństwo pracy?", "Technika, organizacja, ludzie."),
+          ("Dla kogo norma (np. dotycząca maszyn) jest obowiązkowa?", "Dla producentów maszyn i urządzeń; dla użytkownika jest zalecana."),
+          ("Od kiedy w Polsce mówimy o ryzyku zawodowym i co pracownik robi z oceną?", "Od 1996 r.; zapoznaje się z nią i ją podpisuje.")],
+ zadania=[("Najsłabszym ogniwem procesu pracy jest według prowadzącego:<br>A) maszyna B) organizacja robót C) człowiek D) przepis", "<b>C</b> — na końcu łańcucha zawsze stoi człowiek i to jego błąd stoi za większością wypadków."),
+          ("Co stoi wyżej w hierarchii?<br>A) zasada B) przepis C) są równorzędne D) zależy od pracodawcy", "<b>B</b> — przepis wynika z ustawy lub rozporządzenia, zasada nie musi być nigdzie zapisana."),
+          ("Normy dotyczące rusztowań dla użytkownika są:<br>A) zawsze obowiązkowe B) zalecane C) zakazane D) obowiązkowe tylko na budowie", "<b>B</b> — normy są dla użytkownika zalecane, obowiązkowe dla producentów."),
+          ("„Wchodzimy po schodach przodem” to przykład:<br>A) przepisu B) normy C) zasady D) decyzji inspektora", "<b>C</b> — przyjęty sposób działania, którego nie zapisano w przepisie."),
+          ("CIOP to:<br>A) Centralna Inspekcja Ochrony Pracowników B) Centralny Instytut Ochrony Pracy C) Centrum Inżynierii Ochrony Przeciwpożarowej D) Centralny Inspektorat Organizacji Pracy", "<b>B</b> — instytut badawczy od bezpieczeństwa pracy, wydaje m.in. publikacje o ocenie ryzyka.")],
+ wideo="bhp-b1", **NAGL),
+
+dict(
+ id="b2", tytul="Obowiązki pracownika i kierownika",
+ zajecia="wykład 17.10",
+ problem="Kto za co odpowiada, gdy na budowie ktoś pracuje bez kasku: pracownik, który go nie założył, czy kierownik, który na to patrzył? Na teście i w życiu odpowiedź brzmi: obaj, ale z innych przepisów.",
+ egzamin="„Egzekwowanie to jest bardzo ważna rzecz. Zawsze pracodawca egzekwuje od kierownika, a kierownik musi egzekwować od pracownika” (17.10, 00:12:42).",
+ teoria="""<p><b>Pracownik</b> (Kodeks pracy) ma: przestrzegać przepisów i zasad BHP oraz poleceń przełożonych, dbać o maszyny i ład, stosować <b>ochronę zbiorową</b> (np. siatki) i <b>środki ochrony indywidualnej</b> (kask, okulary, szelki), nosić odzież roboczą, poddawać się badaniom i szkoleniom, <b>niezwłocznie zgłaszać wypadki i zagrożenia</b>. Gdy grozi mu bezpośrednie niebezpieczeństwo, ma prawo powstrzymać się od pracy.</p>
+<p><b>Osoba kierująca</b> (art. 212): organizuje stanowiska zgodnie z BHP, pilnuje sprawności ŚOI, chroni ludzi przed zasypaniem w wykopie, upadkiem z wysokości, porażeniem i przygnieceniem, a w <b>punkcie 5 — egzekwuje</b> przestrzeganie przepisów. Kierownik, który nie egzekwuje, nie uwolni się od odpowiedzialności.</p>
+<p>Narzędzia: <b>kara porządkowa</b> (art. 108) — kara pieniężna za jedno przekroczenie najwyżej jednodniowe wynagrodzenie, łącznie najwyżej 1/10 wynagrodzenia; w cięższych sprawach art. 52 (dyscyplinarka). Pracodawcy i kierującym grozi grzywna z kodeksu wykroczeń — według prowadzącego od lipca 2–60 tys. zł — i odpowiedzialność karna. Wydanie ŚOI i odzieży zawsze za <b>podpisem</b> pracownika: „kwit na stół”.</p>""",
+ zapamietaj="<ul><li>łańcuch: pracodawca → kierownik → pracownik</li><li>art. 212 pkt 5 = egzekwowanie</li><li>art. 108: kara pieniężna max 1 dniówka za przekroczenie, łącznie max 1/10</li><li>ochrona zbiorowa chroni grupę, ŚOI — jedną osobę</li><li>wydanie ŚOI = podpis pracownika</li></ul>",
+ przyklad="Kierownik na twojej budowie widzi zbrojarza na stropie bez kasku. Co i w jakiej kolejności powinno się stać?",
+ kroki=[
+  ("<b>Krok 1.</b> Sprawdź, czy kask w ogóle został wydany i pokwitowany.", W('tabela przydziału ŚOI + <i class="n">podpis pracownika</i>')),
+  ("<b>Krok 2.</b> Kierownik wydaje polecenie założenia kasku — od razu, na miejscu.", W('art. 212 pkt 5: <i class="n">egzekwowanie</i>')),
+  ("<b>Krok 3.</b> Odmowa albo recydywa → wniosek o karę porządkową.", W('art. 108: upomnienie, nagana albo <i class="n">kara pieniężna ≤ 1 dniówka</i>')),
+  ("<b>Krok 4.</b> Jeśli kierownik przymyka oko, odpowiada on — pracodawca egzekwuje od niego.", W('<i class="n">pracodawca → kierownik → pracownik</i>')),
+  ("<b>Wniosek.</b> Po wypadku inspektor pyta o trzy rzeczy: czy wydano, czy pokwitował, czy egzekwowano.", W('<i class="n">kwit na stół</i>')),
+ ],
+ bledy=["„Pracownik nie założył kasku, więc to jego problem” — kierownik ma obowiązek egzekwować.",
+        "Kara pieniężna „za karę” w wysokości tygodniówki — limit to jednodniowe wynagrodzenie za jedno przekroczenie.",
+        "Wydanie sprzętu bez podpisu — w postępowaniu powypadkowym sprzętu „nie było”."],
+ pytania=[("Który punkt art. 212 prowadzący podkreślał najmocniej?", "Punkt 5 — egzekwowanie przestrzegania przepisów BHP od podwładnych."),
+          ("Ile najwyżej wynosi kara pieniężna z art. 108 za jedno przekroczenie?", "Jednodniowe wynagrodzenie; łącznie nie więcej niż 1/10 wynagrodzenia."),
+          ("Siatka bezpieczeństwa to ochrona zbiorowa czy ŚOI?", "Zbiorowa — chroni całą grupę pracowników.")],
+ zadania=[("Kara pieniężna z art. 108 KP za jedno przekroczenie nie może przekroczyć:<br>A) tygodniowego wynagrodzenia B) jednodniowego wynagrodzenia C) 2000 zł D) 1/10 pensji za każde przekroczenie", "<b>B</b> — jednodniowe wynagrodzenie; 1/10 to limit łączny, nie za jedno przekroczenie."),
+          ("Kto egzekwuje przestrzeganie BHP od pracownika na budowie?<br>A) inspektor pracy B) osoba kierująca (kierownik) C) koordynator ZUS D) sam pracownik", "<b>B</b> — art. 212 pkt 5 nakłada obowiązek egzekwowania na kierującego."),
+          ("Który środek jest środkiem ochrony zbiorowej?<br>A) kask B) szelki C) siatka bezpieczeństwa D) okulary ochronne", "<b>C</b> — siatka chroni wszystkich pracujących, reszta chroni jedną osobę."),
+          ("Grzywna dla pracodawcy z kodeksu wykroczeń za naruszenie BHP (od lipca, wg prowadzącego) to:<br>A) 1–30 tys. zł B) 2–60 tys. zł C) do 5 tys. zł D) 180 stawek dziennych", "<b>B</b> — prowadzący: mandat zaczyna się od 2 tys., grzywna do 60 tys. zł.")],
+ wideo="bhp-b2", **NAGL),
+
+dict(
+ id="b3", tytul="Ryzyko zawodowe, badania lekarskie, szkolenia i chemia",
+ zajecia="wykład 17.10",
+ problem="Nowy pracownik chce wejść na budowę od jutra. Bez czego nie wolno go wpuścić i co musi podpisać? Prowadzący wprost: za brak badań wystawia mandaty.",
+ egzamin="„Artykuł 229, bardzo ważna rzecz. Za to piszę mandaty zawsze, i to wcale nie takie małe” (17.10, 00:58:56). Do zapisania: od H300 wzwyż — substancja niebezpieczna (00:47:00).",
+ teoria="""<p><b>Ryzyko zawodowe</b> (art. 226): pracodawca ocenia i dokumentuje ryzyko, czyli prawdopodobieństwo niekorzystnych zdarzeń na stanowisku, i stosuje środki, które je zmniejszają. Metody z zajęć: PN-N-18002, Risk Score, pięciu kroków, PHA. Pracownik ma ocenę przeczytać, zrozumieć i podpisać. Aktualizacja <b>po wypadku</b>, a bez wypadków <b>co 5 lat</b>.</p>
+<p><b>Badania lekarskie</b> (art. 229): <b>wstępne</b> (kandydat, młodociany, przeniesienie na inne stanowisko), <b>okresowe</b> (gdy mija termin poprzednich), <b>kontrolne</b> (po zwolnieniu dłuższym niż 30 dni). Bez aktualnego orzeczenia pracodawca <b>nie może dopuścić</b> do pracy. Przy pracy powyżej 3 m dopuszczenie do pracy na wysokości musi być w orzeczeniu. <b>Szkolenia</b>: instruktaż ogólny 3 h, stanowiskowy 8 h; potem okresowe, przy pracach szczególnie niebezpiecznych raz w roku.</p>
+<p><b>Choroba zawodowa</b> = choroba wywołana czynnikami środowiska pracy i wpisana do wykazu; decyzję wydaje powiatowy inspektor sanitarny. <b>Chemia</b>: każda substancja ma etykietę i <b>kartę charakterystyki (16 punktów)</b>; zwroty zagrożenia <b>od H300 wzwyż</b> = substancja niebezpieczna; przechowujesz zamknięte, nigdy w butelce po wodzie. Azbest usuwa tylko firma z uprawnieniami.</p>""",
+ zapamietaj="<ul><li>ocena ryzyka: po wypadku albo co 5 lat, z podpisem</li><li>badania: wstępne · okresowe · kontrolne (&gt; 30 dni L4)</li><li>bez orzeczenia nie wpuszczasz na budowę (art. 229 § 4)</li><li>instruktaż ogólny 3 h, stanowiskowy 8 h</li><li>karta charakterystyki 16 pkt · H300+ = niebezpieczna</li></ul>",
+ przyklad="Przyjmujesz pracownika 1 sierpnia, a on przynosi orzeczenie lekarskie dopiero 21 sierpnia (przykład z zajęć). Jak to zrobić dobrze?",
+ kroki=[
+  ("<b>Krok 1.</b> Przed pierwszym dniem: skierowanie na badania wstępne z czynnikami z oceny ryzyka (np. praca na wysokości).", W('skierowanie → <i class="n">orzeczenie przed startem</i>')),
+  ("<b>Krok 2.</b> Do czasu orzeczenia pracownik nie wchodzi na budowę — trzy tygodnie pracy bez badań to naruszenie art. 229 § 4.", W('<i class="n">brak orzeczenia = brak wejścia</i>')),
+  ("<b>Krok 3.</b> Pierwszy dzień: instruktaż ogólny i stanowiskowy, karta szkolenia z podpisem.", W('instruktaż <i class="n">3 h + 8 h</i>')),
+  ("<b>Krok 4.</b> Zapoznanie z oceną ryzyka i wydanie ŚOI — wszystko za podpisem.", W('<i class="n">ocena ryzyka + ŚOI pokwitowane</i>')),
+  ("<b>Krok 5.</b> Po 40 dniach L4 w trakcie roboty — zanim wróci na budowę:", W('<i class="n">badanie kontrolne</i> (L4 &gt; 30 dni)')),
+ ],
+ bledy=["„Badania zrobi w pierwszym tygodniu pracy” — najpierw orzeczenie, potem praca.",
+        "Mylenie badań okresowych z kontrolnymi: kontrolne są po zwolnieniu dłuższym niż 30 dni.",
+        "Rozpuszczalnik przelany do butelki po wodzie — przykład z zajęć skończył się wypiciem."],
+ pytania=[("Kiedy aktualizuje się ocenę ryzyka zawodowego?", "Po wypadku przy pracy, a bez wypadków co 5 lat."),
+          ("Kto wydaje decyzję o chorobie zawodowej?", "Powiatowy inspektor sanitarny (po opinii lekarzy)."),
+          ("Ile trwa instruktaż ogólny, a ile stanowiskowy?", "Ogólny 3 h, stanowiskowy 8 h.")],
+ zadania=[("Badanie kontrolne wykonuje się:<br>A) co roku po 50. roku życia B) przy przeniesieniu na inne stanowisko C) po zwolnieniu lekarskim dłuższym niż 30 dni D) przed przyjęciem do pracy", "<b>C</b> — kontrolne są po niezdolności do pracy powyżej 30 dni; B i D to badania wstępne."),
+          ("Ile punktów ma karta charakterystyki substancji?<br>A) 8 B) 12 C) 16 D) 20", "<b>C</b> — 16 punktów, pobierasz ją od producenta lub dostawcy."),
+          ("Kto wydaje decyzję o stwierdzeniu choroby zawodowej?<br>A) lekarz medycyny pracy B) inspektor pracy C) powiatowy inspektor sanitarny D) pracodawca", "<b>C</b> — lekarze wydają opinię, decyzję wydaje PIS."),
+          ("Bez zdarzeń wypadkowych ocenę ryzyka zawodowego aktualizuje się:<br>A) co roku B) co 3 lata C) co 5 lat D) nigdy", "<b>C</b> — co 5 lat; po wypadku od razu."),
+          ("Instruktaż stanowiskowy trwa:<br>A) 3 h B) 5 h C) 8 h D) 16 h", "<b>C</b> — 8 h; 3 h to instruktaż ogólny.")],
+ wideo="bhp-b3",
+ yt_dane={"yt_id": "sg4RoLVPReA", "start_s": 0, "tytul": "Co to jest ocena ryzyka zawodowego? Czym jest ryzyko zawodowe?", "kanal": "Sklep BHP - alleBHP.pl"},
+ **NAGL),
+
+dict(
+ id="b4", tytul="Pomieszczenia pracy w liczbach i ochrona ppoż.",
+ zajecia="wykład 7.11",
+ problem="Ile godzin w pomieszczeniu robi z niego pomieszczenie stałej pracy, ile powietrza na osobę, jaki hałas — to czyste pytania testowe. Prowadzący dwa z nich zapowiedział wprost.",
+ egzamin="Trzy rodzaje pomieszczeń: „proponuję sobie zapamiętać, bo (…) na teście jest jedno z tych pytań” (7.11, 00:20:22). Hałas: „norma jest 85 dB. To takie jedno z kolejnych pytań, które (…) w tym teście się pojawia” (00:56:48).",
+ teoria="""<p><b>Pomieszczenie stałej pracy</b>: łączny pobyt w ciągu doby <b>powyżej 4 h</b>. <b>Czasowej pracy</b>: na jednej zmianie <b>od 2 do 4 h</b>. Poniżej 2 h to <b>nie jest</b> pomieszczenie pracy. Nie są nimi też szklarnie, obory, chlewnie i pomieszczenia ze specjalnym reżimem i ŚOI. Rozróżnij: <b>teren zakładu</b> (ogrodzony obszar — ważny przy kwalifikacji wypadku), <b>miejsce pracy</b> (przestrzeń wyznaczona przez pracodawcę), <b>stanowisko pracy</b> (przestrzeń z wyposażeniem).</p>
+<p>Na pracownika: <b>2 m²</b> wolnej podłogi i <b>13 m³</b> wolnej objętości powietrza. Wysokość pomieszczenia stałej pracy: <b>3 m</b>, z czynnikami szkodliwymi <b>3,3 m</b>; czasowej: 2,2 m / 2,5 m. Poniżej poziomu terenu co do zasady nie wolno — wyjątek za zgodą <b>WIS w porozumieniu z OIP</b>. Temperatura minimum: 14 °C praca fizyczna, 18 °C biurowa. Światło dzienne optymalnie okna : podłoga <b>1:8</b>; sztuczne: zwykle ok. 300 lx, komputer 500 lx. <b>Hałas: NDN 85 dB</b>.</p>
+<p><b>Ppoż.</b>: budynki ZL (ludzie), PM (produkcja, magazyny), IN (inwentarskie). Grupy pożarów i gaśnic: <b>A</b> ciała stałe, <b>B</b> ciecze, <b>C</b> gazy, <b>D</b> metale lekkie. Akumulatorownia wydziela <b>wodór</b>: lekki dach, najwyższa kondygnacja, drzwi na zewnątrz. Zaplecze: ustęp do 75 m od stanowiska (125 m na otwartej przestrzeni), jadalnia od 20 pracowników na zmianie.</p>""",
+ zapamietaj="<ul><li>stała &gt; 4 h · czasowa 2–4 h · &lt; 2 h — nie jest pomieszczeniem pracy</li><li>13 m³ i 2 m² na osobę</li><li>3 m / 3,3 m wysokości</li><li>hałas 85 dB</li><li>gaśnice: A stałe · B ciecze · C gazy · D metale</li></ul>",
+ przyklad="Chcesz w piwnicy biura urządzić pracownię kosztorysową dla 3 osób, 6 h dziennie. Przejdź wymagania po kolei.",
+ kroki=[
+  ("<b>Krok 1. Rodzaj.</b> 6 h na dobę:", W('&gt; 4 h → <i class="n">pomieszczenie stałej pracy</i>')),
+  ("<b>Krok 2. Lokalizacja.</b> Piwnica jest poniżej poziomu terenu — co do zasady zakaz.", W('wyjątek: <i class="n">zgoda WIS w porozumieniu z OIP</i>')),
+  ("<b>Krok 3. Wysokość i powietrze.</b> Bez czynników szkodliwych:", W('≥ <i class="n">3 m</i> w świetle, ≥ <i class="n">13 m³</i> wolnego powietrza i 2 m² podłogi na osobę')),
+  ("<b>Krok 4. Klimat i światło.</b> Praca biurowa przy komputerach:", W('≥ <i class="n">18 °C</i>, oświetlenie <i class="n">500 lx</i>')),
+  ("<b>Wniosek.</b> Przykład z zajęć: cukiernię w piwnicy 1,9–2,2 m, bez wentylacji, zamknięto. Taniej postawić pracownię na parterze.", W('<i class="n">piwnica = zgoda albo inne pomieszczenie</i>')),
+ ],
+ bledy=["Pomieszczenie stałej pracy „od 8 h” — próg to powyżej 4 h na dobę.",
+        "Mylenie 13 m³ z 15 m³ — 15 m³ dotyczy odstępstw przy obniżonej wysokości.",
+        "Gaszenie magnezu czy sodu gaśnicą „do wszystkiego” — metale lekkie to grupa D."],
+ pytania=[("Ile godzin decyduje o pomieszczeniu stałej pracy?", "Łączny pobyt powyżej 4 h w ciągu doby."),
+          ("Ile wynosi NDN hałasu podane na zajęciach?", "85 dB."),
+          ("Dlaczego akumulatorownię lokuje się na najwyższej kondygnacji?", "Wydziela się wodór; przy wybuchu niszczy się dach, a nie cały budynek.")],
+ zadania=[("Pomieszczenie stałej pracy to takie, w którym łączny pobyt pracownika w ciągu doby:<br>A) przekracza 2 h B) przekracza 4 h C) wynosi co najmniej 6 h D) wynosi 8 h", "<b>B</b> — powyżej 4 h; 2–4 h to pomieszczenie czasowej pracy."),
+          ("Norma hałasu na stanowisku pracy podana na zajęciach to:<br>A) 75 dB B) 80 dB C) 85 dB D) 90 dB", "<b>C</b> — 85 dB to NDN; 80 dB to próg działania."),
+          ("Wolna objętość powietrza na jednego pracownika to co najmniej:<br>A) 10 m³ B) 13 m³ C) 15 m³ D) 20 m³", "<b>B</b> — 13 m³; 15 m³ to warunek odstępstw od wysokości."),
+          ("Zgodę na pomieszczenie pracy poniżej poziomu terenu wydaje:<br>A) PINB B) straż pożarna C) WIS w porozumieniu z OIP D) wójt", "<b>C</b> — wojewódzki inspektor sanitarny w porozumieniu z okręgowym inspektorem pracy."),
+          ("Gaśnica grupy D służy do gaszenia:<br>A) ciał stałych B) cieczy C) gazów D) metali lekkich", "<b>D</b> — magnez, sód, potas.")],
+ wideo="bhp-b4", **NAGL),
+
+dict(
+ id="b5", tytul="Maszyny: CE na blasze, WE na papierze, osłony",
+ zajecia="wykład 7.11 · wykład 17.10",
+ problem="Kupujesz pilarkę, zagęszczarkę albo drabinę. Co musi być na tabliczce, co w papierach, a co na samej maszynie, żeby inspektor nie kazał jej wywieźć z budowy? Ok. 40% wypadków przy pracy dotyczy maszyn.",
+ egzamin="„Deklaracja zgodności, to proszę sobie zapamiętać, to jest literka WE” (7.11, 00:00:50). Drabina: „PN-EN 131 będziecie na budowie (…) mieli na porządku dziennym” (00:13:56).",
+ teoria="""<p><b>Maszyna</b> to zespół sprzężonych części, z których co najmniej jedna jest ruchoma, z układem sterowania i zasilania. Przy odbiorze nowej maszyny sprawdzasz trzy rzeczy: <b>znak CE</b> na tabliczce znamionowej, <b>deklarację zgodności WE</b> (w języku któregoś kraju UE) i <b>instrukcję po polsku</b>. Hak: <b>CE na blasze, WE na papierze</b>. Dokumentację techniczno-ruchową (DTR) trzymasz 10 lat.</p>
+<p>Art. 283 KP: nie wolno wyposażać stanowisk w maszyny bez oceny zgodności. Maszyny nowe spełniają <b>wymagania zasadnicze</b>; stare (sprzed wejścia przepisów unijnych) trzeba było dostosować do <b>wymagań minimalnych</b> — zespół pracodawcy przechodzi checklistę (PIP, CIOP) i spisuje protokół. Nowa maszyna niezgodna → <b>nadzór rynku</b> wobec producenta. Maszyny szczególnie niebezpieczne (np. obrabiarki do drewna) przechodzą przez <b>jednostkę notyfikowaną</b>.</p>
+<p>Obsługa: zielony = start, czerwony = stop, stop ma pierwszeństwo, jest <b>wyłącznik awaryjny</b> („grzybek”). Elementy ruchome (pasy, łańcuchy, koła zębate) osłonięte <b>do wysokości 2,5 m</b> — tyle sięga ręka stojącego człowieka. Konserwacja tylko na postoju; uwaga na <b>ruch bezwładnościowy</b>. Urządzenia ochronne: oburęczne (prasy), bezdotykowe (fotokomórki), osłony z blokadą. <b>Drabina nie ma znaku CE</b> — musi mieć oznaczenie <b>PN-EN 131</b>.</p>""",
+ zapamietaj="<ul><li>CE — tabliczka znamionowa; WE — deklaracja zgodności</li><li>instrukcja po polsku</li><li>DTR 10 lat</li><li>osłony elementów ruchomych do 2,5 m</li><li>drabina: PN-EN 131, nie CE</li></ul>",
+ przyklad="Na budowę przyjeżdża nowa pilarka tarczowa z Chin i drabina z marketu. Zrób odbiór tak, jak zrobi go inspektor.",
+ kroki=[
+  ("<b>Krok 1. Tabliczka.</b> Producent, typ, zasilanie — i znak:", W('<i class="n">CE</i> na tabliczce znamionowej')),
+  ("<b>Krok 2. Papiery.</b> Deklaracja zgodności — przykład z zajęć: Chińczycy napisali „deklaracja zgodności CE”. To błąd.", W('<i class="n">deklaracja WE</i> + instrukcja po polsku')),
+  ("<b>Krok 3. Osłony.</b> Kaptur nad tarczą, osłona pod stołem, klin rozszczepiający (przeciw odrzutowi), popychacz.", W('elementy ruchome osłonięte <i class="n">do 2,5 m</i>')),
+  ("<b>Krok 4. Sterowanie.</b> Start/stop opisane, działa grzybek.", W('<i class="n">stop ma pierwszeństwo przed start</i>')),
+  ("<b>Krok 5. Drabina.</b> Na drabinie nie szukasz CE.", W('<i class="n">PN-EN 131</i> — bez tego „za bramę i do utylizacji”')),
+ ],
+ bledy=["„Deklaracja CE” — dokument to deklaracja WE; CE to znak na maszynie.",
+        "Szukanie znaku CE na drabinie — drabina ma spełniać PN-EN 131.",
+        "Regulacja albo czyszczenie maszyny w ruchu — konserwacja tylko na postoju, po zatrzymaniu się elementów."],
+ pytania=[("Co jest na tabliczce, a co w dokumentach: CE czy WE?", "CE na tabliczce znamionowej, WE na deklaracji zgodności."),
+          ("Do jakiej wysokości osłania się elementy ruchome i dlaczego?", "Do 2,5 m — mniej więcej tyle sięga ręka stojącego człowieka."),
+          ("Jak długo przechowuje się DTR maszyny?", "10 lat.")],
+ zadania=[("Deklarację zgodności oznacza się według prowadzącego symbolem:<br>A) CE B) WE C) PN D) IP", "<b>B</b> — WE to dokument, CE to oznakowanie wyrobu."),
+          ("Instrukcja użytkowania maszyny używanej w Polsce musi być:<br>A) w dowolnym języku UE B) po angielsku C) po polsku D) w języku producenta", "<b>C</b> — wymaga tego ustawa o języku polskim; deklaracja może być w dowolnym języku UE."),
+          ("Elementy ruchome maszyn muszą być osłonięte do wysokości:<br>A) 1,8 m B) 2,5 m C) 1,1 m D) 3 m", "<b>B</b> — 2,5 m, zasięg ręki stojącego człowieka."),
+          ("Jakie oznaczenie musi mieć drabina?<br>A) CE B) znak B C) PN-EN 131 D) IP 41", "<b>C</b> — drabina nie ma znaku CE, musi spełniać PN-EN 131."),
+          ("Który element pilarki tarczowej chroni przed odrzutem materiału?<br>A) popychacz B) klin rozszczepiający C) osłona pod stołem D) wyłącznik", "<b>B</b> — klin rozszczepiający nie pozwala, by rzaz zacisnął się na tarczy i wyrzucił element.")],
+ wideo="bhp-b5",
+ yt_dane={"yt_id": "jDuUzBCuk5o", "start_s": 0, "tytul": "Deklaracja zgodności - czym jest, kto ją wystawia?", "kanal": "Jakub Maj - Discolm"},
+ **NAGL),
+
+dict(
+ id="b6", tytul="Plac budowy: zawiadomienie, strefa, wykopy, prąd",
+ zajecia="wykład 21.11",
+ problem="To twoje podwórko, tylko przepisami. Kiedy zawiadomić inspektora pracy, jak szeroka strefa niebezpieczna, do jakiej głębokości wolno kopać bez rozparcia — wszystko z rozporządzenia, które prowadzący kazał pobrać.",
+ egzamin="„To jest 6 luty 2003 rok. (…) To jest szczegółowy ten przepis i zawsze do niego musimy się odwoływać” (21.11, 00:03:12). Do testu: przeczytać wykłady i mieć to rozporządzenie.",
+ teoria="""<p>Podstawa: <b>rozporządzenie z 6 lutego 2003 r. w sprawie BHP przy robotach budowlanych</b>; czego w nim brak, bierzesz z ogólnych przepisów BHP. Kodeks pracy (art. 304) każe zapewnić bezpieczne warunki także zleceniobiorcom i samozatrudnionym. Za całość budowy zawsze odpowiada <b>kierownik budowy</b>; kilku pracodawców na jednym terenie → <b>koordynator</b> (art. 208). Na większych budowach — plan <b>BIOZ</b>. Urządzenia pod dozorem UDT (żurawie, wózki widłowe) muszą mieć decyzję dopuszczającą, a operator uprawnienia.</p>
+<p><b>Zawiadomienie inspektora pracy</b>: inwestor, <b>7 dni przed</b> rozpoczęciem budowy, gdy roboty trwają ponad 30 dni roboczych i pracuje jednocześnie co najmniej 20 osób, albo gdy zakres przekracza 500 osobodni. Plac: ogrodzenie ≥ <b>1,5 m</b>; <b>strefa niebezpieczna</b> ≥ 1/10 wysokości, z której mogą spadać przedmioty, ale <b>nie mniej niż 6 m</b>, ogrodzona balustradą 1,1 m; przejścia przez nią pod daszkami. Drogi dla pieszych: 0,75 m jednokierunkowe, 1,2 m dwukierunkowe. Taśma ostrzegawcza <b>nie jest zabezpieczeniem</b>.</p>
+<p><b>Wykopy</b>: ściany pionowe bez rozparcia tylko <b>do 1 m</b> w gruntach zwartych; głębiej — zabezpieczenie i bezpieczne zejście. Urobek <b>poza klinem odłamu</b> gruntu. <b>Prąd</b>: rozdzielnica budowlana zamknięta, podłącza osoba z uprawnieniami, pomiar izolacji → protokół do dziennika budowy. Od linii napowietrznej do 1 kV stanowisko co najmniej <b>3 m</b>, przy wyższych napięciach dalej. Porażenie to najczęściej wypadek śmiertelny.</p>""",
+ zapamietaj="<ul><li>rozporządzenie 6.02.2003 = BHP przy robotach budowlanych</li><li>zawiadomienie PIP: 7 dni przed startem</li><li>ogrodzenie 1,5 m · strefa ≥ 6 m</li><li>wykop pionowy bez rozparcia ≤ 1 m (grunt zwarty)</li><li>linia do 1 kV: min. 3 m</li></ul>",
+ przyklad="Remont kamienicy: elewacja 15 m od chodnika, wykop pod przyłącze 1,6 m, rozdzielnica na podwórku. Przygotuj plac.",
+ kroki=[
+  ("<b>Krok 1. Formalności.</b> Sprawdź, czy budowa przekracza progi zawiadomienia.", W('jeśli tak — inwestor: <i class="n">PIP 7 dni przed startem</i>')),
+  ("<b>Krok 2. Strefa.</b> 1/10 z 15 m to 1,5 m, ale przepis daje minimum:", W('strefa niebezpieczna <i class="n">≥ 6 m</i>, balustrada 1,1 m; przejście pod daszkiem')),
+  ("<b>Krok 3. Wykop 1,6 m.</b> Głębiej niż 1 m — pionowe ściany wymagają zabezpieczenia.", W('<i class="n">obudowa / rozparcie</i> + bezpieczne zejście; urobek poza klinem odłamu')),
+  ("<b>Krok 4. Prąd.</b> Rozdzielnica zamknięta, kable nie leżą w błocie pod kołami.", W('<i class="n">pomiar izolacji → protokół do dziennika</i>')),
+  ("<b>Krok 5. Otwór w stropie.</b> Taśma to tylko ostrzeżenie.", W('<i class="n">przykryć albo ogrodzić balustradą</i>')),
+ ],
+ bledy=["Strefa niebezpieczna liczona tylko z 1/10 wysokości — minimum to 6 m.",
+        "„Metr dwadzieścia głębokości to jeszcze bez szalunku” — bez rozparcia tylko do 1 m w gruntach zwartych.",
+        "Urobek zwalony tuż przy krawędzi — dociąża klin odłamu i ściana jedzie."],
+ pytania=[("Ile dni przed rozpoczęciem budowy inwestor zawiadamia inspektora pracy?", "7 dni (gdy spełnione są progi: czas trwania i liczba pracowników albo osobodni)."),
+          ("Jaka jest minimalna szerokość strefy niebezpiecznej?", "1/10 wysokości, z której mogą spadać przedmioty, ale nie mniej niż 6 m."),
+          ("Do jakiej głębokości wolno kopać wykop o ścianach pionowych bez rozparcia?", "Do 1 m w gruntach zwartych.")],
+ zadania=[("Szczegółowe przepisy BHP przy robotach budowlanych zawiera rozporządzenie z:<br>A) 26.09.1997 B) 6.02.2003 C) 30.04.2002 D) 16.09.2004", "<b>B</b> — 6 lutego 2003 r.; prowadzący kazał je pobrać przed testem."),
+          ("Inwestor zawiadamia inspektora pracy o rozpoczęciu budowy (przy spełnieniu warunków):<br>A) 3 dni B) 7 dni C) 14 dni D) 30 dni przed startem", "<b>B</b> — 7 dni przed rozpoczęciem budowy lub rozbiórki."),
+          ("Minimalna wysokość ogrodzenia placu budowy to:<br>A) 1,0 m B) 1,1 m C) 1,5 m D) 2,0 m", "<b>C</b> — 1,5 m; 1,1 m to wysokość balustrady."),
+          ("Minimalna odległość stanowiska pracy od linii napowietrznej do 1 kV:<br>A) 1 m B) 3 m C) 5 m D) 10 m", "<b>B</b> — 3 m; przy wyższych napięciach odległość rośnie."),
+          ("Wykop o ścianach pionowych bez rozparcia w gruntach zwartych można kopać do głębokości:<br>A) 0,5 m B) 1 m C) 1,5 m D) 2 m", "<b>B</b> — do 1 m; głębiej trzeba zabezpieczyć ściany.")],
+ wideo="bhp-b6",
+ yt_dane={"yt_id": "Ih4yo_EO7qQ", "start_s": 60, "tytul": "Bezpieczeństwo głębokich wykopów - strategie ochrony robót ziemnych", "kanal": "tvdoiib Wrocław"},
+ **NAGL),
+
+dict(
+ id="b7", tytul="Praca na wysokości, poręcze, szelki, rusztowania",
+ zajecia="wykład 21.11 · 7.11 · 5.12",
+ problem="Najczęstsze rażące naruszenie na budowach według prowadzącego: praca na wysokości bez zabezpieczenia. I dwa pewne pytania testu: od ilu metrów to „wysokość” i ile ma poręcz.",
+ egzamin="„Jest takie pytanko w tym zestawie końcowym: praca na wysokości to praca wykonywana na powierzchni co najmniej 1 m od podłogi lub ziemi” (21.11, 01:04:25). Poręcz: „110, no widzicie, za dwa tygodnie jest zaliczenie” (5.12, 00:24:57).",
+ teoria="""<p><b>Praca na wysokości</b> = praca na powierzchni <b>co najmniej 1 m</b> nad podłogą lub ziemią. Przy pracy <b>powyżej 3 m</b> dopuszczenie musi być w orzeczeniu lekarskim. Hak: <b>metr, trzy, sto dziesięć</b>.</p>
+<p><b>Poręcz ochronna</b>: <b>1,1 m</b>, krawężnik (bortnica) <b>0,15 m</b>, poprzeczka w połowie wysokości. Kolejność: najpierw <b>ochrona zbiorowa</b> (balustrady, siatki), <b>szelki</b> dopiero gdy zbiorowej nie da się zastosować. Szelki: znak CE, linka nie dłuższa niż 1,5 m, wycofanie po 5 latach albo od razu po zadziałaniu przy upadku.</p>
+<p><b>Rusztowanie</b> stawia się według dokumentacji producenta albo projektu indywidualnego; montuje osoba z uprawnieniami, do użytkowania dopuszcza <b>kierownik budowy wpisem do dziennika</b>. Musi mieć tabliczkę (wykonawca, dopuszczalne obciążenie), kotwienie, a metalowe — piorunochron. Pomost roboczy szczelny, obciążenie 250 kg. Rusztowanie „warszawskie” nie ma certyfikatu. Otwory w stropach przykrywasz albo grodzisz — taśma nie wystarczy.</p>""",
+ zapamietaj="<ul><li>wysokość od 1 m</li><li>orzeczenie: powyżej 3 m</li><li>poręcz 1,1 m · krawężnik 0,15 m · poprzeczka w połowie</li><li>najpierw ochrona zbiorowa, potem szelki</li><li>rusztowanie dopuszcza kierownik budowy wpisem do dziennika</li></ul>",
+ przyklad="Docieplenie elewacji domu: rusztowanie systemowe do 7 m, dwóch ludzi na pomoście. Co sprawdzasz przed wpuszczeniem ekipy?",
+ kroki=[
+  ("<b>Krok 1. Ludzie.</b> Praca do 7 m, czyli powyżej 3 m:", W('orzeczenia z <i class="n">dopuszczeniem do pracy na wysokości</i>')),
+  ("<b>Krok 2. Montaż.</b> Wg dokumentacji producenta, przez osobę z uprawnieniami, z kotwieniem.", W('<i class="n">tabliczka</i>: wykonawca, dopuszczalne obciążenie')),
+  ("<b>Krok 3. Poręcze</b> na każdym poziomie roboczym:", W('<i class="n">1,1 m + krawężnik 0,15 m + poprzeczka</i>')),
+  ("<b>Krok 4. Odbiór.</b> Bez wpisu rusztowanie nie jest dopuszczone.", W('<i class="n">wpis kierownika budowy do dziennika</i>')),
+  ("<b>Krok 5. Wiatr.</b> Przykład z zajęć: pracownik bez umowy spadł z rusztowania przy wietrze — pracodawca podsuwał mu potem w szpitalu zlecenie.", W('przy silnym wietrze <i class="n">przerwać pracę</i>; umowa przed wejściem na budowę')),
+ ],
+ bledy=["„Szelki wystarczą” — najpierw ochrona zbiorowa, szelki gdy jej się nie da zastosować.",
+        "Poprzeczka na 0,9 m zamiast poręczy 1,1 m — przykład z wypadku omawianego na zajęciach.",
+        "Szelki „jak nowe” po zadziałaniu przy upadku — idą do wycofania od razu."],
+ pytania=[("Od jakiej wysokości mówimy o pracy na wysokości?", "Od 1 m nad podłogą lub ziemią."),
+          ("Jak wysoka jest poręcz ochronna i co jeszcze ma?", "1,1 m, krawężnik 0,15 m i poprzeczkę w połowie wysokości."),
+          ("Kto dopuszcza rusztowanie do użytkowania?", "Kierownik budowy — wpisem do dziennika budowy.")],
+ zadania=[("Od jakiej wysokości nad podłogą lub ziemią mówimy o pracy na wysokości?<br>A) 0,5 m B) 1 m C) 1,5 m D) 2 m", "<b>B</b> — co najmniej 1 m; prowadzący zapowiedział to pytanie."),
+          ("Wysokość poręczy ochronnej to:<br>A) 100 cm B) 105 cm C) 110 cm D) 114 cm", "<b>C</b> — 110 cm; 114 cm zmierzono w omawianym wypadku."),
+          ("Co stosujesz w pierwszej kolejności przy pracy na wysokości?<br>A) szelki B) kask C) balustrady i siatki D) linkę 1,5 m", "<b>C</b> — ochrona zbiorowa ma pierwszeństwo przed indywidualną."),
+          ("Po ilu latach wycofuje się szelki bezpieczeństwa, nawet nieużywane?<br>A) 2 B) 3 C) 5 D) 10", "<b>C</b> — po 5 latach, a po zadziałaniu przy upadku od razu."),
+          ("Rusztowanie do użytkowania dopuszcza:<br>A) inspektor pracy B) monter C) kierownik budowy D) inwestor", "<b>C</b> — wpisem do dziennika budowy bierze za nie odpowiedzialność.")],
+ wideo="bhp-b7",
+ yt_dane={"yt_id": "LOLGO5E5OXk", "start_s": 0, "tytul": "PRACA NA WYSOKOŚCI | #58 | Dawid Kumor | BHPiSZKOLENIA", "kanal": "Dawid Kumor | BHPiSZKOLENIA"},
+ **NAGL),
+
+dict(
+ id="b8", tytul="Wypadek przy pracy: cztery elementy i rodzaje",
+ zajecia="wykład 5.12",
+ problem="Pracownik zasłabł przy maszynie, ktoś spadł z dachu, robiąc coś bez polecenia, ktoś pobił się z kolegą. Który z nich to wypadek przy pracy? Rozstrzygają cztery elementy, które muszą wystąpić łącznie.",
+ egzamin="„Cztery (…) i podstawowa zasada. One muszą wystąpić łącznie” (5.12, 00:04:12). „Protokół to jest protokół, a karta to jest karta. Nie trzeba mylić” (00:02:49).",
+ teoria="""<p><b>Wypadek przy pracy</b>: <b>nagłe</b> zdarzenie, wywołane <b>przyczyną zewnętrzną</b>, powodujące <b>uraz lub śmierć</b>, które nastąpiło <b>w związku z pracą</b>. Brak jednego elementu = nie ma wypadku przy pracy. Hak: <b>N-U-Z-Z</b>. Nagłość — do jednej zmiany roboczej. Uraz — także psychiczny. Przyczyna zewnętrzna — maszyna, prąd, chemia, nadmierny wysiłek; sama choroba to przyczyna wewnętrzna. Związek z pracą obejmuje też działanie <b>w interesie zakładu bez polecenia</b>.</p>
+<p>Odróżnij <b>wydarzenie</b> (upadek z wysokości, porażenie) od <b>przyczyny</b> (brak barierki, uszkodzony przewód). Na zajęciach nie uznano: bójki na tle osobistym, samobójstwa, zasłabnięcia z powodu tętniaka. Są też zdarzenia <b>zrównane</b> z wypadkiem przy pracy (np. podróż służbowa, staż z urzędu pracy, zlecenie) — świadczenia są, ale nie obciążają składki pracodawcy.</p>
+<p>Rodzaje: <b>śmiertelny</b> (śmierć na miejscu albo w ciągu 6 miesięcy), <b>zbiorowy</b> (co najmniej 2 osoby w jednym zdarzeniu), <b>ciężki</b> (m.in. utrata wzroku, słuchu, mowy, choroba nieuleczalna, całkowita niezdolność do pracy w zawodzie, trwałe zeszpecenie). O ciężkości decyduje <b>uraz</b>, nie długość L4. <b>Protokół</b> — przy umowie o pracę; <b>karta wypadku</b> — przy umowach cywilnoprawnych i w drodze do/z pracy. Świadczenia wypłaca ZUS, a bez zgłoszenia do ubezpieczenia (7 dni od zatrudnienia) ich nie ma.</p>""",
+ zapamietaj="<ul><li>nagłość · uraz · zewnętrzna przyczyna · związek z pracą — łącznie</li><li>nagłość ≤ 1 zmiana robocza</li><li>śmiertelny ≤ 6 mies. · zbiorowy ≥ 2 osoby · ciężki wg urazu</li><li>protokół = umowa o pracę; karta = zlecenie, droga</li><li>wydarzenie ≠ przyczyna</li></ul>",
+ przyklad="Dwóch twoich ludzi bez polecenia demontuje stary wentylator z dachu hali (ok. 5 m) i spada (przypadek z zajęć). Wypadek przy pracy?",
+ kroki=[
+  ("<b>Krok 1. Nagłość.</b> Upadek trwał sekundy.", W('<i class="n">jest</i>')),
+  ("<b>Krok 2. Przyczyna zewnętrzna.</b> Upadek z wysokości, brak zabezpieczenia — nie choroba.", W('<i class="n">jest</i>')),
+  ("<b>Krok 3. Uraz.</b> Jeden z nich trwale niezdolny do pracy.", W('<i class="n">jest</i> — i to ciężki')),
+  ("<b>Krok 4. Związek z pracą.</b> Brak polecenia, ale teren zakładu, godziny pracy i działanie w interesie zakładu.", W('<i class="n">jest</i> — prowadzący zeznał tak w sądzie pracy')),
+  ("<b>Kwalifikacja.</b> Wszystkie cztery łącznie:", W('<i class="n">wypadek przy pracy, ciężki</i> → zgłoszenie do PIP i prokuratora')),
+ ],
+ bledy=["„Nie było polecenia, więc to nie wypadek” — działanie w interesie zakładu też się liczy.",
+        "„Ciężki, bo trzy miesiące L4” — o ciężkości decyduje uraz, nie zwolnienie.",
+        "Mylenie wydarzenia z przyczyną: upadek to wydarzenie, brak barierki to przyczyna."],
+ pytania=[("Ile elementów definicji musi wystąpić łącznie?", "Cztery: nagłość, przyczyna zewnętrzna, uraz lub śmierć, związek z pracą."),
+          ("Kiedy wypadek jest śmiertelny?", "Gdy śmierć nastąpiła na miejscu albo w ciągu 6 miesięcy od wypadku."),
+          ("Kiedy sporządza się kartę wypadku zamiast protokołu?", "Przy umowach cywilnoprawnych (np. zlecenie) i przy wypadku w drodze do/z pracy.")],
+ zadania=[("Ile elementów definicji musi wystąpić łącznie, by zdarzenie było wypadkiem przy pracy?<br>A) 2 B) 3 C) 4 D) 5", "<b>C</b> — nagłość, przyczyna zewnętrzna, uraz, związek z pracą."),
+          ("Który element NIE należy do definicji wypadku przy pracy?<br>A) nagłość B) przyczyna zewnętrzna C) wina pracodawcy D) uraz", "<b>C</b> — wina pracodawcy nie jest elementem definicji."),
+          ("Śmierć musi nastąpić w ciągu jakiego okresu, by wypadek był śmiertelny?<br>A) 1 mies. B) 3 mies. C) 6 mies. D) 12 mies.", "<b>C</b> — na miejscu albo w ciągu 6 miesięcy."),
+          ("Przy upadku z wysokości przyczyną (a nie wydarzeniem) jest:<br>A) upadek B) uraz głowy C) brak zabezpieczenia D) śmierć", "<b>C</b> — upadek to wydarzenie, brak zabezpieczenia to przyczyna."),
+          ("O tym, czy wypadek jest ciężki, decyduje:<br>A) liczba dni zwolnienia B) rodzaj urazu C) decyzja ZUS D) wiek poszkodowanego", "<b>B</b> — liczy się uraz, nie długość L4.")],
+ wideo="bhp-b8",
+ yt_dane={"yt_id": "wCJ_tTQoWfE", "start_s": 0, "tytul": "Wypadek przy pracy", "kanal": "Państwowa Inspekcja Pracy"},
+ **NAGL),
+
+dict(
+ id="b9", tytul="Postępowanie powypadkowe krok po kroku",
+ zajecia="wykład 5.12",
+ problem="Wypadek już się zdarzył. Kto dzwoni do inspektora i prokuratora, czego nie wolno ruszać, kto siada w zespole, w jakiej kolejności rozmawia się z ludźmi i ile jest czasu na protokół — to procedura, którą prowadzący zna od strony kontrolującego.",
+ egzamin="„Zawsze decyzja należy do pracodawcy (…) tam nie jest napisane, że to policja, tylko w kodeksie pracy, tylko pracodawca” (5.12, 00:00:32). Rada prowadzącego: w razie wątpliwości lepiej zgłosić.",
+ teoria="""<p><b>Pracownik</b> niezwłocznie zawiadamia przełożonego. <b>Pracodawca</b>: zabezpiecza miejsce, udziela pierwszej pomocy, ogranicza zagrożenie (prąd, chemia) i niezwłocznie ustala okoliczności i przyczyny. Przy wypadku <b>ciężkim, śmiertelnym, zbiorowym</b> zawiadamia <b>inspektora pracy i prokuratora</b> — zgłasza pracodawca, nie policja. Do ich zgody nie wolno ruszać maszyn ani przestawiać przedmiotów (wyjątek: ratowanie ludzi lub mienia); przy wypadku lekkim zgodę daje pracodawca z SIP.</p>
+<p><b>Zespół powypadkowy</b>: służba BHP + społeczny inspektor pracy. U pracodawcy poniżej 20 pracowników: specjalista spoza zakładu + przeszkolony pracownik. Jednoosobowa działalność i zleceniobiorcy → postępowanie prowadzi ZUS. Zespół robi oględziny, szkic i zdjęcia od razu, opisuje maszynę, bierze pod uwagę pogodę i porę dnia, <b>wysłuchuje najpierw naocznych świadków, poszkodowanego na końcu</b>. Przyczyny dzieli na techniczne, organizacyjne i ludzkie; dokonuje kwalifikacji prawnej (uznanie/nieuznanie z uzasadnieniem), a pracodawca ją zatwierdza.</p>
+<p><b>Terminy</b>: protokół w ciągu <b>14 dni</b> od zawiadomienia (opóźnienie uzasadnia się w protokole). Przed zatwierdzeniem poszkodowany poznaje protokół i może zgłosić uwagi; prowadzący mówił o 5 dniach — w przepisie 5 dni to termin zatwierdzenia protokołu przez pracodawcę. Wnioski profilaktyczne muszą odpowiadać przyczynom, a ocenę ryzyka się aktualizuje. Dalej: rejestr wypadków, karta statystyczna do GUS, ZUS IWA do końca stycznia. Ukrycie wypadku: grzywna 2–60 tys. zł, karnie do 3 lat.</p>""",
+ zapamietaj="<ol><li>pomoc + zabezpieczenie miejsca</li><li>ciężki/śmiertelny/zbiorowy → PIP i prokurator (zgłasza pracodawca)</li><li>zespół: BHP + SIP</li><li>świadkowie najpierw, poszkodowany na końcu</li><li>protokół w 14 dni</li><li>profilaktyka = przyczyny · aktualizacja oceny ryzyka</li></ol>",
+ przyklad="Twój pracownik na etacie spada z rusztowania i trafia do szpitala z urazem kręgosłupa. Przeprowadź firmę przez procedurę.",
+ kroki=[
+  ("<b>Krok 1. Ratunek.</b> Pierwsza pomoc, pogotowie, odcięcie zagrożenia.", W('<i class="n">pomoc i zabezpieczenie miejsca</i>; gapiów i dziennikarzy nie wpuszczasz')),
+  ("<b>Krok 2. Ocena.</b> Uraz kręgosłupa może dać trwałą niezdolność — wątpliwość rozstrzygasz na korzyść zgłoszenia.", W('traktuj jak <i class="n">ciężki</i> → telefon do <i class="n">PIP i prokuratora</i>')),
+  ("<b>Krok 3. Miejsce.</b> Rusztowania nie rozbierasz i nie poprawiasz.", W('<i class="n">bez zmian do zgody inspektora i prokuratora</i>')),
+  ("<b>Krok 4. Zespół.</b> Ponad 20 pracowników — BHP + SIP; mniej — specjalista z zewnątrz + przeszkolony pracownik.", W('<i class="n">zespół powypadkowy</i>: oględziny, szkic, zdjęcia, pomiary (np. poręcz)')),
+  ("<b>Krok 5. Rozmowy.</b> Bez sugerowania odpowiedzi.", W('<i class="n">naoczni świadkowie → poszkodowany na końcu</i>')),
+  ("<b>Krok 6. Protokół.</b> Przyczyny: techniczne, organizacyjne, ludzkie; kwalifikacja; wnioski dopasowane do przyczyn.", W('<i class="n">14 dni</i>; zatwierdza pracodawca')),
+  ("<b>Krok 7. Po protokole.</b> Rejestr wypadków, aktualizacja oceny ryzyka, karta statystyczna do GUS.", W('<i class="n">rejestr + ocena ryzyka + GUS</i>')),
+ ],
+ bledy=["„Policja przyjechała, to zgłosiła” — obowiązek zgłoszenia ma pracodawca.",
+        "Wysłuchanie poszkodowanego na początku — najpierw świadkowie, on na końcu.",
+        "Wnioski profilaktyczne „przeszkolić wszystkich”, gdy przyczyną była brakująca poręcz — wnioski muszą odpowiadać przyczynom."],
+ pytania=[("Kto zgłasza wypadek ciężki do inspektora pracy i prokuratora?", "Pracodawca."),
+          ("Jaki jest standardowy skład zespołu powypadkowego?", "Służba BHP i społeczny inspektor pracy."),
+          ("W jakim terminie sporządza się protokół powypadkowy?", "W ciągu 14 dni od zawiadomienia o wypadku.")],
+ zadania=[("Kto ma obowiązek zgłosić wypadek ciężki do inspektora pracy i prokuratora?<br>A) policja B) pracodawca C) poszkodowany D) lekarz", "<b>B</b> — Kodeks pracy nakłada ten obowiązek na pracodawcę."),
+          ("Standardowy skład zespołu powypadkowego to:<br>A) pracodawca i lekarz B) inspektor PIP i prokurator C) służba BHP i społeczny inspektor pracy D) kierownik i świadek", "<b>C</b> — BHP reprezentuje pracodawcę, SIP pracownika."),
+          ("Zgodę na zmiany w miejscu wypadku śmiertelnego wydaje:<br>A) pracodawca z SIP B) inspektor pracy i prokurator C) ZUS D) wojewoda", "<b>B</b> — przy ciężkim, śmiertelnym i zbiorowym decydują te organy."),
+          ("Protokół powypadkowy sporządza się w terminie:<br>A) 5 dni B) 7 dni C) 14 dni D) 30 dni", "<b>C</b> — 14 dni od zawiadomienia; opóźnienie trzeba uzasadnić."),
+          ("Postępowanie powypadkowe przy jednoosobowej działalności prowadzi:<br>A) PIP B) ZUS C) GUS D) sąd pracy", "<b>B</b> — ZUS, na podstawie karty wypadku.")],
+ wideo="bhp-b9",
+ yt_dane={"yt_id": "cgbPHYvnydI", "start_s": 0, "tytul": "Co zrobić jak dojdzie do wypadku przy pracy", "kanal": "EHS Consulting"},
+ **NAGL),
+
+dict(
+ id="b10", tytul="Ergonomia i stanowisko przy komputerze",
+ zajecia="wykład 5.12",
+ problem="Ergonomia to druga połowa nazwy przedmiotu, a prowadzący wziął stanowisko komputerowe jako wzorcowy przykład. Jedno pytanie zapowiedział wprost: od ilu godzin mówimy o stałym stanowisku przy komputerze.",
+ egzamin="„Kiedy będzie praca stała? No, za dwa tygodnie sprawdzimy. (…) Powyżej 4 godzin” (5.12, 01:00:44).",
+ teoria="""<p><b>Ergonomia</b> (z greckiego) to interdyscyplinarna nauka o dostosowaniu narzędzi, maszyn i warunków pracy do anatomicznych i psychologicznych możliwości człowieka. Czerpie z fizjologii pracy, psychologii, medycyny pracy, antropologii, nauk technicznych, socjologii, nawet estetyki. <b>Korekcyjna</b> poprawia istniejące stanowiska; <b>koncepcyjna</b> uwzględnia człowieka już na etapie projektu. Obsługa maszyny ma trzy fazy: <b>percepcja</b> (odbiór sygnału), <b>decyzja</b> (przetworzenie), <b>sterowanie</b> (ruch na urządzeniu).</p>
+<p><b>Stałe stanowisko przy komputerze</b> — według prowadzącego praca przy monitorze <b>powyżej 4 h dziennie</b> (w przepisie: co najmniej połowa dobowego wymiaru czasu pracy). Wymiary z zajęć: monitor <b>40–75 cm</b> od oczu, 0,6 m między monitorami, co najmniej 0,8 m od tyłu sąsiedniego monitora; krzesło obrotowe, oparcie odchylane 5–30° do tyłu; klawiatura z regulacją 0–15°; <b>kąt prosty</b> między ramieniem a przedramieniem; oświetlenie <b>500 lx</b>.</p>
+<p>Pracodawca: organizuje stanowisko, przeplata pracę przy monitorze inną pracą i daje przerwy, kieruje na badania i <b>dofinansowuje okulary</b>, jeśli lekarz je zaleci.</p>""",
+ zapamietaj="<ul><li>korekcyjna = poprawiam istniejące · koncepcyjna = w projekcie</li><li>percepcja → decyzja → sterowanie</li><li>stałe stanowisko komputerowe: powyżej 4 h (wg prowadzącego)</li><li>monitor 40–75 cm · 500 lx</li><li>kąt prosty ramię–przedramię</li></ul>",
+ przyklad="Twoja kosztorysantka siedzi 6 h dziennie przy dwóch monitorach w ciasnym pokoju. Zrób jej stanowisko „pod test i pod plecy”.",
+ kroki=[
+  ("<b>Krok 1. Kwalifikacja.</b> 6 h przy monitorze:", W('powyżej 4 h → <i class="n">stałe stanowisko przy komputerze</i>')),
+  ("<b>Krok 2. Monitor.</b> Odsuwasz ekran i ustawiasz górną krawędź na wysokości oczu.", W('<i class="n">40–75 cm</i> od oczu')),
+  ("<b>Krok 3. Krzesło i klawiatura.</b>", W('krzesło obrotowe, oparcie <i class="n">5–30°</i>; klawiatura <i class="n">0–15°</i>; ramię–przedramię <i class="n">90°</i>')),
+  ("<b>Krok 4. Światło i sąsiedzi.</b> Biurko kolegi za jej plecami:", W('<i class="n">500 lx</i>; ≥ 0,8 m od tyłu sąsiedniego monitora')),
+  ("<b>Krok 5. Organizacja.</b> Przerwy i przeplatanie innej pracy; okulista zaleca okulary.", W('pracodawca <i class="n">dofinansowuje okulary</i>')),
+ ],
+ bledy=["Mylenie ergonomii korekcyjnej z koncepcyjną — korekcyjna poprawia to, co już stoi.",
+        "300 lx przy komputerze — przy monitorze prowadzący podał 500 lx.",
+        "Monitor „im bliżej, tym lepiej widać” — dolna granica to 40 cm."],
+ pytania=[("Czym różni się ergonomia korekcyjna od koncepcyjnej?", "Korekcyjna poprawia istniejące stanowiska, koncepcyjna uwzględnia ergonomię już na etapie projektu."),
+          ("Jakie są trzy fazy obsługi maszyny?", "Percepcja, decyzja, sterowanie."),
+          ("Od ilu godzin przy monitorze prowadzący mówi o stałym stanowisku?", "Powyżej 4 h dziennie.")],
+ zadania=[("Stałe stanowisko pracy przy komputerze (wg prowadzącego) to praca przy monitorze:<br>A) powyżej 2 h B) powyżej 4 h C) powyżej 6 h D) 8 h dziennie", "<b>B</b> — powyżej 4 h; to pytanie zapowiedział na test."),
+          ("Ergonomia koncepcyjna:<br>A) poprawia istniejące stanowiska B) uwzględnia ergonomię na etapie projektowania C) dotyczy tylko biur D) to inna nazwa BHP", "<b>B</b> — koncepcyjna działa przed powstaniem stanowiska, korekcyjna po."),
+          ("Odległość monitora od oczu to:<br>A) 20–40 cm B) 40–75 cm C) 75–100 cm D) dowolna", "<b>B</b> — 40–75 cm."),
+          ("Natężenie oświetlenia na stanowisku komputerowym:<br>A) 100 lx B) 300 lx C) 500 lx D) 1500 lx", "<b>C</b> — 500 lx; ok. 300 lx to zwykłe stanowisko, 1500 lx chirurg."),
+          ("Pierwsza faza obsługi maszyny to:<br>A) sterowanie B) decyzja C) percepcja D) konserwacja", "<b>C</b> — najpierw odbiór sygnału zmysłami, potem decyzja, na końcu sterowanie.")],
+ wideo="bhp-b10",
+ yt_dane={"yt_id": "RkfwYQhsAeQ", "start_s": 0, "tytul": "Film edukacyjno-szkoleniowy CIOP-PIB „Ergonomia w biurze”", "kanal": "Kuba Wójtowicz - Creativemind (Extrarender)"},
+ **NAGL),
+]

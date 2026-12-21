@@ -1,0 +1,341 @@
+"""Ochrona własności intelektualnej (ULT, sem. 1, r.pr. B. Machul) — treść 10 lekcji.
+
+Przedmiot bez rachunku: „Case krok po kroku” zamiast przykładu z obliczeniami, zadania = zdania prawda/fałsz jak w teście na Moodle.
+W krokach <i class="n">…</i> = to, co doszło w tym kroku (zielone).
+Wycinki z zajęć: klucz owi-<id> w wideo.json (fragmenty: owi_fragmenty.json). YouTube: yt_dane w lekcji (sprawdzone napisami).
+"""
+
+META = dict(slug="owi", nazwa="Ochrona własności intelektualnej", opis="semestr 1, r.pr. B. Machul · test prawda/fałsz na Moodle",
+            stopka="Zaliczenie: test na Moodle, 20 prostych pytań prawda/fałsz. Jeśli uczelnia każe zaliczać stacjonarnie w Przasnyszu — te same pytania. Egzaminu ustnego nie będzie.")
+
+PF = dict(kroki_naglowek="Case krok po kroku", bledy_naglowek="Pułapki w teście",
+          zadania_naglowek="Prawda czy fałsz", zadania_opis="Odpowiedz P/F, potem otwórz uzasadnienie.")
+
+LEKCJE = [
+dict(PF,
+ id="o1", tytul="Źródła prawa i ustawa o prawie autorskim",
+ zajecia="wykład 18.10",
+ problem="Zanim dojdziesz do utworów i licencji, musisz wiedzieć, który akt wygrywa, gdy dwa przepisy mówią co innego. Na budowie widzisz to codziennie: ustawa Prawo budowlane, rozporządzenie o warunkach technicznych, miejscowy plan gminy.",
+ egzamin="„Na Moodlu pojawi się w najbliższym czasie test… będzie 20 pytań, będą to proste pytania, prawda, fałsz” (22.11, 00:01:37). Przy zaliczeniu w Przasnyszu „będą to te same pytania” (00:02:04).",
+ teoria="""<p><b>Hierarchia</b>: akt niższego rzędu musi być zgodny z wyższym. Od góry: <b>Konstytucja RP</b> (1997) → <b>ratyfikowane umowy międzynarodowe</b> (ratyfikowane za zgodą wyrażoną w ustawie mają pierwszeństwo przed ustawą; należą do nich traktaty UE) → <b>ustawy</b> (Sejm, Senat, podpis prezydenta, Dziennik Ustaw) → <b>rozporządzenia</b> (głównie ministrów, wydawane na podstawie delegacji ustawowej) → <b>akty prawa miejscowego</b> (obowiązują na danym terenie).</p>
+<p><b>Prawo UE</b> jest częścią naszego systemu. <b>Rozporządzenie UE</b> obowiązuje wprost, bez wdrażania (np. RODO). <b>Dyrektywę</b> państwo musi wdrożyć do prawa krajowego w wyznaczonym czasie (np. Omnibus: najniższa cena z 30 dni przed promocją).</p>
+<p>Prawo autorskie reguluje <b>ustawa o prawie autorskim i prawach pokrewnych z 1994 r.</b>, wielokrotnie nowelizowana. Dziś na świeczniku: trenowanie AI na cudzych utworach (procesy w USA, m.in. New York Times) i unijny AI Act.</p>""",
+ zapamietaj="<ul><li>Konstytucja → umowy ratyfikowane → ustawy → rozporządzenia → akty prawa miejscowego</li><li>rozporządzenie UE = wprost; dyrektywa = trzeba wdrożyć</li><li>rozporządzenie krajowe zawsze na podstawie ustawy (delegacja)</li><li>prawo autorskie: ustawa z 1994 r.</li></ul>",
+ przyklad="Na budowie masz trzy dokumenty: ustawę Prawo budowlane, rozporządzenie ministra o warunkach technicznych budynków i miejscowy plan zagospodarowania gminy. Ułóż je w hierarchii i powiedz, co wygrywa przy sprzeczności.",
+ kroki=[
+  ("<b>Krok 1.</b> Nazwij rodzaj każdego aktu.", '<p class="wz">Prawo budowlane = <i class="n">ustawa</i> · warunki techniczne = <i class="n">rozporządzenie</i> · plan gminy = <i class="n">akt prawa miejscowego</i></p>'),
+  ("<b>Krok 2.</b> Rozporządzenie wydaje minister na podstawie delegacji z ustawy — nie może iść dalej, niż ustawa pozwala.", '<p class="wz">rozporządzenie <i class="n">pod</i> ustawą</p>'),
+  ("<b>Krok 3.</b> Plan miejscowy obowiązuje tylko na terenie gminy i stoi najniżej.", '<p class="wz">ustawa → rozporządzenie → <i class="n">plan miejscowy</i></p>'),
+  ("<b>Odpowiedź.</b> Przy sprzeczności wygrywa akt wyższego rzędu.", '<p class="wz"><i class="n">Ustawa wygrywa z rozporządzeniem, a oba z planem miejscowym.</i></p>'),
+ ],
+ bledy=["Umowa międzynarodowa „pod ustawą” — nie: ratyfikowana umowa stoi nad ustawami, zaraz pod Konstytucją.",
+        "Dyrektywa „obowiązuje wprost” — wprost działa rozporządzenie UE; dyrektywę trzeba wdrożyć.",
+        "W nagraniu słychać „art. 78 Konstytucji” — katalog źródeł prawa to art. 87, pierwszeństwo umów art. 91. Na teście liczy się kolejność, nie numer."],
+ pytania=[("Co stoi w hierarchii bezpośrednio pod Konstytucją?", "Ratyfikowane umowy międzynarodowe (w tym traktaty UE)."),
+          ("Czym różni się rozporządzenie UE od dyrektywy?", "Rozporządzenie obowiązuje wprost; dyrektywę państwo musi wdrożyć do prawa krajowego."),
+          ("Na jakiej podstawie minister wydaje rozporządzenie?", "Na podstawie delegacji ustawowej — ustawa mówi, kto, co i jak ma wydać.")],
+ zadania=[("Konstytucja RP jest najwyższym aktem prawnym w Polsce.", "<b>Prawda.</b> Konstytucja z 1997 r. stoi na szczycie hierarchii."),
+          ("RODO trzeba było wdrożyć polską ustawą, żeby zaczęło obowiązywać.", "<b>Fałsz.</b> RODO to rozporządzenie UE — obowiązuje wprost."),
+          ("Dyrektywa UE wymaga implementacji do prawa krajowego.", "<b>Prawda.</b> Przykład z zajęć: dyrektywa Omnibus."),
+          ("Akt prawa miejscowego obowiązuje w całym kraju.", "<b>Fałsz.</b> Obowiązuje tylko na terenie działania organu, który go wydał."),
+          ("Ustawa o prawie autorskim i prawach pokrewnych pochodzi z 1994 r.", "<b>Prawda.</b> Wielokrotnie nowelizowana, ale to wciąż ustawa z 1994 r."),
+          ("Rozporządzenie ministra może zmienić ustawę, jeśli jest nowsze.", "<b>Fałsz.</b> Rozporządzenie jest niżej w hierarchii i musi być zgodne z ustawą.")],
+ wideo="owi-o1",
+ yt_dane={"yt_id": "HpDrUlp-zcg", "start_s": 198, "tytul": "„Źródła prawa w państwie demokratycznym” — dr hab. Ryszard Piotrowski", "kanal": "Senat Rzeczypospolitej Polskiej"}),
+
+dict(PF,
+ id="o2", tytul="Utwór: co jest chronione, a co nie",
+ zajecia="wykład 18.10 · 22.11",
+ problem="Rysunek, wizualizacja, projekt wnętrza, zdjęcie z realizacji — kiedy to już utwór? Od tej odpowiedzi zależy wszystko dalej: kto ma prawa, czy trzeba pytać o zgodę, czy można skopiować.",
+ teoria="""<p><b>Utwór</b> (art. 1 ustawy) to każdy przejaw działalności twórczej o indywidualnym charakterze, ustalony w jakiejkolwiek postaci, <b>niezależnie od wartości, przeznaczenia i sposobu wyrażenia</b>. Może być bezwartościowy — liczy się twórczość i indywidualny charakter. Drukowanie na drukarce 3D cudzego projektu to działanie <b>odtwórcze</b>; własny projekt — <b>twórcze</b>.</p>
+<p>Ustawa wymienia utwory <b>przykładowo</b> („w szczególności”): literackie, naukowe, kartograficzne, programy komputerowe, plastyczne, fotograficzne, lutnicze, wzornictwa przemysłowego, <b>architektoniczne, architektoniczno-urbanistyczne i urbanistyczne</b>, muzyczne, sceniczne, choreograficzne, audiowizualne. Utwór powstaje <b>z chwilą ustalenia</b>, nawet nieukończony (jedna strona książki), i jest chroniony <b>bez żadnych formalności</b>. Dla bezpieczeństwa warto mieć dowód — np. protokół notarialny albo komorniczy protokół stanu faktycznego.</p>
+<p><b>Chroniony jest tylko sposób wyrażenia.</b> Nie są chronione odkrycia, idee, procedury, metody i zasady działania, koncepcje matematyczne. Hasbro przegrywało z twórcami Eurobiznesu: zasady gry nie są chronione, a grafika była inna. <b>Wyłączone z ochrony</b>: akty normatywne i ich urzędowe projekty, urzędowe dokumenty, materiały, znaki i symbole, opublikowane opisy patentowe lub ochronne, proste informacje prasowe.</p>
+<p><b>Program komputerowy</b> chroni się jak utwór literacki — ale nie jego idee i zasady działania. Bez zgody wolno zrobić kopię zapasową oraz badać i testować funkcjonalność programu.</p>""",
+ zapamietaj="<ul><li>twórczy + indywidualny + ustalony = utwór; wartość bez znaczenia</li><li>ochrona od ustalenia, bez rejestracji</li><li>katalog utworów jest przykładowy</li><li>idea, metoda, zasada działania — bez ochrony</li><li>akty prawne, dokumenty urzędowe, opisy patentowe, proste informacje prasowe — wyłączone</li></ul>",
+ przyklad="Robisz dla klienta dwa rysunki: inwentaryzację istniejącego mieszkania (odrysowane ściany z pomiarów) i własną aranżację łazienki z nietypową zabudową. Klient mówi: „pomysł z wnęką mam od was, ale narysuje mi to ktoś inny”. Co tu jest utworem?",
+ kroki=[
+  ("<b>Krok 1.</b> Inwentaryzacja: odwzorowujesz to, co istnieje. Brak twórczego, indywidualnego wkładu.", '<p class="wz">inwentaryzacja = <i class="n">działanie odtwórcze, nie utwór</i></p>'),
+  ("<b>Krok 2.</b> Aranżacja: własne rozwiązanie, twój wybór układu i detalu. Jest twórcza i indywidualna.", '<p class="wz">aranżacja = <i class="n">przejaw działalności twórczej o indywidualnym charakterze</i></p>'),
+  ("<b>Krok 3.</b> Czy ustalona? Wystarczy szkic na kartce — nawet niedokończony.", '<p class="wz">szkic istnieje → <i class="n">utwór od chwili ustalenia</i>, bez rejestracji</p>'),
+  ("<b>Krok 4.</b> Sam pomysł „wnęka w ścianie” to idea — tej prawo autorskie nie chroni.", '<p class="wz">idea → <i class="n">bez ochrony</i>; chroniony jest twój rysunek (sposób wyrażenia)</p>'),
+  ("<b>Odpowiedź.</b>", '<p class="wz"><i class="n">Utworem jest tylko aranżacja. Ktoś inny może narysować wnękę po swojemu; nie może skopiować twojego rysunku.</i></p>'),
+ ],
+ bledy=["„Utwór musi być wartościowy” — nie, liczy się twórczy i indywidualny charakter.",
+        "„Ochrona od rejestracji w urzędzie” — prawo autorskie nie wymaga żadnych formalności; chroni od ustalenia.",
+        "„Katalog utworów w ustawie jest zamknięty” — jest przykładowy („w szczególności”)."],
+ pytania=[("Od kiedy utwór jest chroniony?", "Od chwili ustalenia — nawet nieukończony, bez formalności."),
+          ("Dlaczego Hasbro przegrywało z twórcami Eurobiznesu?", "Zasady działania gry nie są chronione, a warstwa graficzna była inna."),
+          ("Wymień trzy rzeczy wyłączone spod ochrony.", "Np. akty normatywne i ich urzędowe projekty, urzędowe dokumenty i symbole, opublikowane opisy patentowe, proste informacje prasowe.")],
+ zadania=[("Utwór musi mieć wartość artystyczną, żeby był chroniony.", "<b>Fałsz.</b> Ochrona „niezależnie od wartości, przeznaczenia i sposobu wyrażenia”."),
+          ("Utwór jest chroniony dopiero po zarejestrowaniu w urzędzie.", "<b>Fałsz.</b> Chroniony od ustalenia, bez formalności."),
+          ("Nieukończony utwór (np. jeden rozdział) może być już utworem.", "<b>Prawda.</b> Liczy się ustalenie, nie ukończenie."),
+          ("Prawo autorskie chroni idee i metody działania.", "<b>Fałsz.</b> Chroni tylko sposób wyrażenia."),
+          ("Opublikowany opis patentowy jest wyłączony spod ochrony prawa autorskiego.", "<b>Prawda.</b> Wszyscy muszą móc go znać."),
+          ("Program komputerowy jest chroniony jak utwór literacki.", "<b>Prawda.</b> Idee i zasady działania programu — już nie.")],
+ wideo="owi-o2"),
+
+dict(PF,
+ id="o3", tytul="Opracowanie i inspiracja",
+ zajecia="wykład 18.10",
+ problem="Klient przynosi cudzy projekt i prosi: „zróbmy tak samo, tylko trochę inaczej”. Przeróbka cudzego utworu to <b>opracowanie</b> — a na nie trzeba zgody autora. Prowadzący: prawa zależne są „bardzo, ale to bardzo istotne” dla każdego, kto kupuje prawa.",
+ egzamin="„Autorskie prawa zależne… z punktu widzenia nabywającego prawa autorskie bardzo, ale to bardzo istotne” (18.10, 00:40:41). Podanie twórcy i tytułu oryginału na opracowaniu: „to jest bardzo istotne zastrzeżenie” (00:51:50).",
+ teoria="""<p><b>Opracowanie</b> cudzego utworu — tłumaczenie, przeróbka, adaptacja — jest osobnym utworem, ale bez uszczerbku dla praw do oryginału. <b>Rozporządzanie i korzystanie z opracowania wymaga zezwolenia twórcy utworu pierwotnego</b> (to <b>autorskie prawo zależne</b>), chyba że prawa majątkowe do oryginału wygasły. Na egzemplarzach opracowania trzeba podać <b>twórcę i tytuł utworu pierwotnego</b>.</p>
+<p>Kupujesz prawa majątkowe i nie zastrzegasz praw zależnych? Wolno ci działać tylko na utworze w tej postaci, w jakiej go dostałeś. Adaptacja filmowa kupionej książki = drugi raz zapłacić autorowi. Twórca może <b>cofnąć zezwolenie</b>, jeśli opracowania nie rozpowszechniono w ciągu <b>5 lat</b>; wypłacone wynagrodzenie nie podlega zwrotowi. To przepis <b>względnie dyspozytywny</b> — strony mogą to zmienić w umowie.</p>
+<p><b>Dokumentacja projektowa</b> robiona na zlecenie do danej inwestycji to zwykle osobny utwór z przeniesionymi prawami, nie opracowanie. Ale przeniesienie tego rozwiązania jeden do jednego na <b>inną inwestycję</b> wymaga odrębnej zgody autora. <b>Inspiracja</b> to korzystanie z cudzego dzieła, które nie jest jeszcze opracowaniem — granica jest trudna (np. przebudowa wnętrz istniejącego budynku), a procesy trwają latami. Sprawy IP rozpatruje 5 wyspecjalizowanych wydziałów: Warszawa, Gdańsk, Poznań, Kraków, Wrocław.</p>""",
+ zapamietaj="<ul><li>opracowanie = tłumaczenie, przeróbka, adaptacja</li><li>korzystanie z opracowania = zgoda twórcy oryginału</li><li>na opracowaniu: twórca + tytuł oryginału</li><li>5 lat bez rozpowszechnienia → twórca może cofnąć zgodę (umowa może to zmienić)</li><li>kupując prawa majątkowe, zastrzeż prawa zależne</li></ul>",
+ przyklad="Inwestor ma projekt wnętrza od architektki (z przeniesionymi prawami do tego mieszkania). Prosi cię, żebyś „lekko zmienił” układ i zrealizował to samo w drugim lokalu. Co musisz mieć?",
+ kroki=[
+  ("<b>Krok 1.</b> Zmiana cudzego projektu to przeróbka.", '<p class="wz">przeróbka = <i class="n">opracowanie</i> utworu architektki</p>'),
+  ("<b>Krok 2.</b> Korzystanie z opracowania wymaga zgody twórcy oryginału — chyba że inwestor kupił też prawa zależne.", '<p class="wz">sprawdź umowę: <i class="n">czy przeniesiono prawo do opracowań?</i></p>'),
+  ("<b>Krok 3.</b> Drugi lokal to inna inwestycja. Projekt robiony do konkretnej inwestycji przeniesiony 1:1 gdzie indziej = odrębna zgoda autorki.", '<p class="wz">drugi lokal → <i class="n">odrębna zgoda autorki</i></p>'),
+  ("<b>Krok 4.</b> Czy to tylko inspiracja? Jeśli z oryginału zostaje rozpoznawalny układ i detal — to opracowanie; granica sporna, procesy trwają latami.", '<p class="wz">ryzyko sporu → <i class="n">lepiej mieć zgodę niż argument „to inspiracja”</i></p>'),
+  ("<b>Odpowiedź.</b>", '<p class="wz"><i class="n">Potrzebujesz zgody architektki (najlepiej na piśmie), a na rysunkach — jej nazwiska i tytułu oryginału.</i></p>'),
+ ],
+ bledy=["„Kupiłem prawa majątkowe, więc mogę przerabiać” — bez zastrzeżenia praw zależnych nie możesz.",
+        "„Opracowanie nie jest utworem” — jest osobnym utworem, tylko zależnym od oryginału.",
+        "Liczenie 5 lat od dowolnej daty — to 5 lat od udzielenia zezwolenia bez rozpowszechnienia opracowania."],
+ pytania=[("Podaj trzy przykłady opracowania.", "Tłumaczenie, przeróbka, adaptacja."),
+          ("Co trzeba umieścić na egzemplarzach opracowania?", "Imię i nazwisko twórcy oraz tytuł utworu pierwotnego."),
+          ("Kiedy na opracowanie nie trzeba zgody twórcy oryginału?", "Gdy autorskie prawa majątkowe do oryginału wygasły.")],
+ zadania=[("Tłumaczenie książki jest opracowaniem.", "<b>Prawda.</b> Tłumaczenie, przeróbka i adaptacja to opracowania."),
+          ("Korzystanie z opracowania nie wymaga zgody twórcy utworu pierwotnego.", "<b>Fałsz.</b> Wymaga — chyba że prawa majątkowe do oryginału wygasły."),
+          ("Na egzemplarzu opracowania trzeba wymienić twórcę i tytuł utworu pierwotnego.", "<b>Prawda.</b> Prowadzący: „bardzo istotne zastrzeżenie”."),
+          ("Twórca może cofnąć zezwolenie, jeśli opracowania nie rozpowszechniono w ciągu 5 lat.", "<b>Prawda.</b> Wypłacone wynagrodzenie nie podlega zwrotowi; umowa może to zmienić."),
+          ("Kupno autorskich praw majątkowych automatycznie daje prawo do adaptacji filmowej.", "<b>Fałsz.</b> Trzeba zastrzec prawa zależne; inaczej potrzebna zgoda autora."),
+          ("Granica między inspiracją a opracowaniem jest ostra i łatwa do ustalenia.", "<b>Fałsz.</b> Jest bardzo trudna, a procesy trwają latami.")],
+ wideo="owi-o3",
+ yt_dane={"yt_id": "1VKNybjcZw4", "start_s": 952, "tytul": "Dlaczego KUPIONY PROJEKT nie jest Twój? Pułapki prawa autorskiego!", "kanal": "ArchiCorrect"}),
+
+dict(PF,
+ id="o4", tytul="Kto jest twórcą: współtwórcy, pracownicy, studenci",
+ zajecia="wykład 18.10",
+ problem="Prawa przysługują twórcy — chyba że ustawa mówi inaczej. A mówi inaczej przy utworach zbiorowych, pracowniczych i naukowych. Dla ciebie to dwie sprawy: co robi pracownik na etacie, a co podwykonawca na B2B, i co uczelnia może zrobić z twoją pracą dyplomową.",
+ egzamin="Prowadzący o pracach dyplomowych: „dlatego ja zawsze mówię studentom, żeby uważali” — uczelnia może z nich korzystać bez wynagrodzenia i bez zgody (18.10, 01:07:09).",
+ teoria="""<p><b>Domniemanie autorstwa</b>: twórcą jest osoba, której nazwisko uwidoczniono na egzemplarzach utworu albo której autorstwo podano do publicznej wiadomości. Da się je obalić, ale trudno. Skoro chodzi o nazwisko — <b>twórcą może być tylko osoba fizyczna</b>, nie spółka.</p>
+<p><b>Współtwórczość</b>: prawa przysługują współtwórcom wspólnie; domniemywa się równe udziały, a w sporze sąd ustala je według wkładu pracy twórczej (frontman nie zawsze wniósł najwięcej). <b>Utwory połączone</b>: autorzy sami je połączyli; każdy może żądać zgody pozostałych na rozpowszechnianie, odmowa tylko przy słusznej podstawie. <b>Utwór zbiorowy</b> (encyklopedia, periodyk): prawa do całości ma producent lub wydawca, do samodzielnych części — ich twórcy; prawo do tytułu domniemywa się na rzecz producenta lub wydawcy.</p>
+<p><b>Utwór pracowniczy</b>: pracodawca nabywa prawa majątkowe <b>z chwilą przyjęcia utworu</b>, w granicach celu umowy o pracę i zgodnego zamiaru stron — razem z przedmiotem, na którym utwór utrwalono (plik, nie laptop). Ma <b>6 miesięcy</b> na zawiadomienie pracownika; milczenie = przyjęcie bez zastrzeżeń. Dotyczy tylko <b>umowy o pracę</b>.</p>
+<p><b>Utwór naukowy</b>: instytucji przysługuje pierwszeństwo publikacji (twórcy — wynagrodzenie); wygasa po 6 miesiącach bez umowy o wydanie albo po 2 latach od przyjęcia bez publikacji. <b>Praca dyplomowa</b>: uczelnia ma pierwszeństwo publikacji; jeśli nie opublikuje jej w ciągu 6 miesięcy od obrony, autor może sam (chyba że praca jest częścią utworu zbiorowego). Uczelnia może z niej korzystać nieodpłatnie i bez zgody autora i udostępnia ją do Jednolitego Systemu Antyplagiatowego.</p>""",
+ zapamietaj="<ul><li>twórca = osoba fizyczna (nazwisko)</li><li>utwór zbiorowy: całość — wydawca/producent</li><li>pracowniczy: prawa majątkowe przechodzą z chwilą przyjęcia; 6 mies. na odpowiedź</li><li>praca dyplomowa: 6 mies. od obrony pierwszeństwo uczelni</li></ul>",
+ przyklad="Wizualizacje łazienek robi dla ciebie projektantka. Wariant A: jest na etacie. Wariant B: wystawia ci faktury (B2B). Kto ma prawa majątkowe do wizualizacji?",
+ kroki=[
+  ("<b>Krok 1.</b> Kto jest twórcą? Zawsze ona — osoba fizyczna. Prawa osobiste (autorstwo) zostają przy niej w obu wariantach.", '<p class="wz">twórca = <i class="n">projektantka</i></p>'),
+  ("<b>Krok 2. Wariant A (etat).</b> Wizualizacje to jej obowiązki ze stosunku pracy.", '<p class="wz">utwór pracowniczy → prawa majątkowe <i class="n">twoje z chwilą przyjęcia</i>, w granicach celu umowy</p>'),
+  ("<b>Krok 3.</b> Masz 6 miesięcy od dostarczenia na przyjęcie, odmowę albo żądanie zmian.", '<p class="wz">milczysz 6 miesięcy → <i class="n">przyjęte bez zastrzeżeń</i></p>'),
+  ("<b>Krok 4. Wariant B (B2B).</b> To nie jest umowa o pracę — reguła utworu pracowniczego nie działa.", '<p class="wz">B2B → prawa <i class="n">zostają przy twórczyni</i>, dopóki nie przeniesie ich umową na piśmie</p>'),
+  ("<b>Odpowiedź.</b>", '<p class="wz"><i class="n">Etat: twoje z chwilą przyjęcia. B2B: potrzebna pisemna umowa przeniesienia praw (lekcja 8), inaczej co najwyżej licencja.</i></p>'),
+ ],
+ bledy=["„Twórcą może być spółka” — nie, tylko osoba fizyczna.",
+        "„Pracodawca nabywa prawa z chwilą stworzenia utworu” — z chwilą <b>przyjęcia</b>.",
+        "„Utwór pracowniczy” przy umowie zlecenia lub B2B — ta reguła dotyczy tylko umowy o pracę."],
+ pytania=[("Dlaczego twórcą może być tylko osoba fizyczna?", "Domniemanie autorstwa wiąże się z nazwiskiem, a nazwisko ma tylko osoba fizyczna."),
+          ("Kto ma prawa majątkowe do encyklopedii jako całości?", "Producent lub wydawca; do samodzielnych haseł — ich autorzy."),
+          ("Kiedy autor może sam opublikować pracę dyplomową?", "Gdy uczelnia nie opublikuje jej w ciągu 6 miesięcy od obrony (chyba że to część utworu zbiorowego).")],
+ zadania=[("Twórcą w rozumieniu prawa autorskiego może być spółka z o.o.", "<b>Fałsz.</b> Tylko osoba fizyczna."),
+          ("Domniemanie autorstwa można obalić.", "<b>Prawda.</b> To domniemanie — da się je obalić, choć trudno."),
+          ("Pracodawca nabywa autorskie prawa majątkowe do utworu pracowniczego z chwilą jego przyjęcia.", "<b>Prawda.</b> W granicach celu umowy o pracę i zgodnego zamiaru stron."),
+          ("Jeśli pracodawca w ciągu 6 miesięcy nie odpowie pracownikowi, utwór uważa się za przyjęty.", "<b>Prawda.</b> Bez zastrzeżeń; strony mogą umówić się inaczej."),
+          ("Uczelnia musi uzyskać zgodę studenta, żeby korzystać z jego pracy dyplomowej.", "<b>Fałsz.</b> Może korzystać nieodpłatnie i bez zgody autora."),
+          ("Prawa majątkowe do utworu zbiorowego jako całości ma redaktor naczelny jako osoba fizyczna.", "<b>Fałsz.</b> Ma je producent lub wydawca.")],
+ wideo="owi-o4",
+ yt_dane={"yt_id": "Sfzl4NRzRCI", "start_s": 0, "tytul": "Twórca i współtwórcy. Jak długo chronimy utwory?", "kanal": "Intelektualni"}),
+
+dict(PF,
+ id="o5", tytul="Prawa osobiste i prawa majątkowe",
+ zajecia="wykład 8.11",
+ problem="Kupiłeś od grafika logo z przeniesieniem praw. Chcesz zmienić kolor i nie podpisywać go nigdzie. Prawa majątkowe masz — ale osobiste zostały przy nim. Prowadzący: nienaruszenie praw majątkowych nie oznacza, że nie naruszysz osobistych.",
+ egzamin="O nienaruszalności treści i formy: „I to jest, proszę Państwa, naprawdę rzecz istotna” (8.11, 00:04:54).",
+ teoria="""<p><b>Autorskie prawa osobiste</b> to niezbywalna, nieograniczona w czasie więź twórcy z utworem. Obejmują: <b>autorstwo</b> i oznaczanie utworu nazwiskiem lub pseudonimem; <b>nienaruszalność treści i formy</b> oraz rzetelne wykorzystanie (bez zgody — żadnych przeróbek); <b>decydowanie o pierwszym udostępnieniu</b> publiczności; <b>nadzór</b> nad sposobem korzystania. Nadzór jest nieodpłatny, więc autorzy wykonują go najrzadziej.</p>
+<p>Praw osobistych nie da się sprzedać. Legalny sposób z praktyki: autor <b>zobowiązuje się ich nie wykonywać</b> i udziela nabywcy <b>pełnomocnictwa nieodwołalnego i niewygasającego na wypadek śmierci</b> do ich wykonywania, a całość zabezpieczają wysokie <b>kary umowne</b>.</p>
+<p><b>Autorskie prawa majątkowe</b> to prawo do korzystania z utworu, rozporządzania nim na wszystkich polach eksploatacji i do <b>wynagrodzenia</b>. Nimi się handluje. Twórca może korzystać sam, udzielić <b>licencji</b> (zgoda na korzystanie; prowadzący: licencję da się „dziś dać, jutro zabrać”, licencje bywają na kraj lub język) albo prawa <b>zbyć</b> — skutek definitywny. Opłata licencyjna: procent od obrotu (ugruntowane firmy) albo kwota stała.</p>""",
+ zapamietaj="<ul><li>osobiste: niezbywalne, bez limitu czasu — autorstwo, nienaruszalność, pierwsze udostępnienie, nadzór</li><li>majątkowe: korzystanie, rozporządzanie, wynagrodzenie — zbywalne</li><li>licencja = zgoda na korzystanie; zbycie = definitywne</li><li>zabezpieczenie nabywcy: zobowiązanie do niewykonywania + pełnomocnictwo + kara umowna</li></ul>",
+ przyklad="Masz umowę przeniesienia praw majątkowych do logo firmy. Chcesz: (1) zmienić kolory i proporcje, (2) nigdzie nie podawać nazwiska grafika. Grafik protestuje. Kto ma rację?",
+ kroki=[
+  ("<b>Krok 1.</b> Prawa majątkowe są twoje — możesz korzystać z logo na polach z umowy.", '<p class="wz">druk, strona, auto firmowe → <i class="n">OK, jeśli są w umowie</i></p>'),
+  ("<b>Krok 2.</b> Zmiana kolorów i proporcji ingeruje w formę utworu.", '<p class="wz">przeróbka → <i class="n">nienaruszalność treści i formy</i> (prawo osobiste grafika)</p>'),
+  ("<b>Krok 3.</b> Pominięcie nazwiska dotyka prawa do autorstwa i oznaczenia utworu.", '<p class="wz">brak podpisu → <i class="n">prawo do autorstwa</i> (osobiste)</p>'),
+  ("<b>Krok 4.</b> Czy umowa ma klauzulę: grafik nie będzie wykonywał praw osobistych i upoważnia cię do ich wykonywania?", '<p class="wz">jest klauzula + kara umowna → <i class="n">jesteś bezpieczny</i>; nie ma → grafik może się upominać</p>'),
+  ("<b>Odpowiedź.</b>", '<p class="wz"><i class="n">Bez klauzuli o prawach osobistych grafik ma rację. Na przyszłość: dopisz ją do każdej umowy o logo, zdjęcia, projekt.</i></p>'),
+ ],
+ bledy=["„Prawa osobiste można sprzedać razem z majątkowymi” — są niezbywalne.",
+        "„Skoro kupiłem prawa majątkowe, mogę wszystko” — nadal możesz naruszyć prawa osobiste.",
+        "Mylenie licencji ze zbyciem: licencja to zgoda na korzystanie, zbycie przenosi prawa definitywnie."],
+ pytania=[("Wymień cztery autorskie prawa osobiste z wykładu.", "Autorstwo i oznaczanie nazwiskiem/pseudonimem; nienaruszalność treści i formy; decyzja o pierwszym udostępnieniu; nadzór nad korzystaniem."),
+          ("Które prawo osobiste autorzy wykonują najrzadziej i dlaczego?", "Nadzór autorski — jest nieodpłatny."),
+          ("Jak nabywca zabezpiecza się przed prawami osobistymi autora?", "Zobowiązanie autora do ich niewykonywania, pełnomocnictwo nieodwołalne i niewygasające na wypadek śmierci, kary umowne.")],
+ zadania=[("Autorskie prawa osobiste są zbywalne.", "<b>Fałsz.</b> Są niezbywalne."),
+          ("Autorskie prawa osobiste są nieograniczone w czasie.", "<b>Prawda.</b> Wygasają tylko prawa majątkowe."),
+          ("Prawo do nienaruszalności treści i formy utworu jest prawem majątkowym.", "<b>Fałsz.</b> To prawo osobiste."),
+          ("Obrót prawami autorskimi odbywa się prawami majątkowymi.", "<b>Prawda.</b> Prawami osobistymi się nie handluje."),
+          ("Nienaruszenie praw majątkowych oznacza, że nie naruszyłeś praw osobistych.", "<b>Fałsz.</b> To dwa osobne zestawy praw."),
+          ("Pełnomocnictwo nieodwołalne i niewygasające na wypadek śmierci pozwala wydawcy wykonywać prawa osobiste autora.", "<b>Prawda.</b> Praktyka uznana za dopuszczalną; zwykle z karami umownymi.")],
+ wideo="owi-o5",
+ yt_dane={"yt_id": "aB70y02O_GY", "start_s": 0, "tytul": "Dlaczego autorskie prawa osobiste to często gwóźdź do trumny?", "kanal": "Wojciech Wawrzak"}),
+
+dict(PF,
+ id="o6", tytul="Dozwolony użytek",
+ zajecia="wykład 8.11",
+ problem="Kiedy wolno skorzystać z cudzego utworu bez pytania o zgodę? Ustawa wymienia zamknięte sytuacje — i każda ma swoje warunki. To najbardziej „testowy” temat: dużo prostych zdań typu „wolno / nie wolno”.",
+ egzamin="O prawie cytatu: „będziecie Państwo namiętnie korzystać, przygotowując swoje prace licencjackie” (8.11, 00:36:52) — ale „żeby robić to z głową” (00:37:56).",
+ teoria="""<p>Dozwolony użytek dotyczy utworów <b>już rozpowszechnionych</b>, nie wymaga niczyjej zgody i jest zasadniczo <b>nieodpłatny</b> (chyba że ustawa mówi inaczej). Rodzaje z wykładu:</p>
+<ul><li><b>użytek osobisty</b> — ty i zamknięty krąg: rodzina, powinowaci, osoby w stosunku towarzyskim (pożyczasz koledze kupioną książkę);</li>
+<li><b>tymczasowe zwielokrotnienie</b> — przemijające kopie w procesie technologicznym (Spotify, Tidal);</li>
+<li><b>prawo przedruku</b> — tylko środki masowego przekazu; sprawozdania o aktualnych wydarzeniach i aktualne artykuły (np. na tematy polityczne, religijne), chyba że <b>wyraźnie zastrzeżono zakaz</b> (stopki redakcyjne); autorowi należy się wynagrodzenie;</li>
+<li><b>cele dydaktyczne i naukowe</b> — fragmenty lub drobne utwory w całości; w internecie tylko dla <b>zidentyfikowanego</b> kręgu uczących się, nauczających, badaczy (studenci z dostępem od uczelni). Publiczny webinar na Facebooku z cudzymi utworami — naruszenie;</li>
+<li><b>prawo cytatu</b> — gdy służy wyjaśnianiu, polemice, analizie krytycznej lub naukowej albo wynika z praw gatunku;</li>
+<li><b>parodia, pastisz, karykatura</b> — w zakresie uzasadnionym prawami gatunku;</li>
+<li><b>ceremonie religijne, uroczystości państwowe</b> — bez korzyści majątkowej; <b>imprezy szkolne i akademickie</b> — nieodpłatnie, urządzenia w tym samym miejscu co publiczność, bez korzyści i bez wynagrodzenia dla wykonawców. Wesele, studniówka — płacisz ZAiKS;</li>
+<li><b>utwory w miejscach publicznych</b> (place, parki, ogrody) — wolno rozpowszechniać, ale <b>nie do tego samego użytku</b>: zdjęcie rzeźby tak, taka sama rzeźba nie;</li>
+<li><b>postępowania sądowe i administracyjne</b> — korzystanie dla potrzeb postępowania.</li></ul>
+<p><b>Obowiązki</b>: podaj imię i nazwisko twórcy oraz źródło (w miarę możliwości). Korzystanie nie może naruszać normalnego korzystania z utworu ani godzić w słuszne interesy twórcy. <b>Utwory osierocone</b> (autora nie da się ustalić) — dopiero po procedurze poszukiwań z udziałem ministra kultury.</p>""",
+ zapamietaj="<ul><li>tylko utwory rozpowszechnione; bez zgody; zwykle za darmo</li><li>osobisty: rodzina, powinowaci, znajomi</li><li>przedruk: tylko media, chyba że zastrzeżono zakaz</li><li>edukacja w sieci: tylko zidentyfikowani odbiorcy</li><li>miejsca publiczne: nie do tego samego użytku</li><li>zawsze: twórca + źródło</li></ul>",
+ przyklad="Robisz rolkę na fanpage firmy: w tle rzeźba z placu przy realizacji, cytat z artykułu o cenach materiałów i popularna piosenka jako podkład. Co mieści się w dozwolonym użytku?",
+ kroki=[
+  ("<b>Krok 1.</b> Rzeźba na placu to utwór w miejscu publicznym. Film z nią to nie „ten sam użytek” co rzeźba.", '<p class="wz">rzeźba w kadrze → <i class="n">dozwolone</i></p>'),
+  ("<b>Krok 2.</b> Fragment artykułu: wolno cytować, jeśli komentujesz lub wyjaśniasz — i podajesz autora oraz źródło.", '<p class="wz">krótki cytat + komentarz + źródło → <i class="n">prawo cytatu</i></p>'),
+  ("<b>Krok 3.</b> Piosenka jako podkład: nie komentujesz jej, nie parodiujesz, a rolka ma przynieść klientów.", '<p class="wz">podkład w reklamie → <i class="n">żaden dozwolony użytek</i></p>'),
+  ("<b>Krok 4.</b> Użytek osobisty? Fanpage to nie rodzina ani znajomi.", '<p class="wz">publiczny profil → <i class="n">nie osobisty</i></p>'),
+  ("<b>Odpowiedź.</b>", '<p class="wz"><i class="n">Rzeźba i cytat — tak (z podpisem źródła). Muzyka — tylko na licencji, np. z biblioteki utworów platformy.</i></p>'),
+ ],
+ bledy=["„Dozwolony użytek obejmuje też utwory nierozpowszechnione” — nie; nieudostępniony utwór „po prostu kradniemy”.",
+        "„Z prawa przedruku może korzystać każdy” — tylko środki masowego przekazu.",
+        "„Edukacyjnie wolno wszystko” — w internecie tylko dla zidentyfikowanych odbiorców, i nie w sposób godzący w interesy twórcy."],
+ pytania=[("Kto mieści się w kręgu użytku osobistego?", "Ty, rodzina, powinowaci i osoby w stosunku towarzyskim."),
+          ("Jak wydawca blokuje przedruk swojego artykułu?", "Wyraźnym zastrzeżeniem zakazu, np. w stopce redakcyjnej."),
+          ("Jakie dwa obowiązki ma korzystający z dozwolonego użytku przy oznaczeniu?", "Podać imię i nazwisko twórcy oraz źródło.")],
+ zadania=[("Pożyczenie kupionej książki koledze mieści się w dozwolonym użytku osobistym.", "<b>Prawda.</b> Stosunek towarzyski to zamknięty krąg."),
+          ("Prawo przedruku przysługuje każdej osobie fizycznej.", "<b>Fałsz.</b> Tylko środkom masowego przekazu."),
+          ("Uczelnia może odtwarzać cudze utwory w publicznym webinarze na Facebooku w ramach dozwolonego użytku edukacyjnego.", "<b>Fałsz.</b> Odbiorcy nie są zidentyfikowani — to naruszenie."),
+          ("Wolno rozpowszechniać fotografię rzeźby stojącej w parku.", "<b>Prawda.</b> Ale nie wolno postawić takiej samej rzeźby."),
+          ("Na weselu z zespołem muzycznym nie trzeba płacić ZAiKS, bo to impreza prywatna.", "<b>Fałsz.</b> Zwolnione są imprezy szkolne i akademickie bez korzyści; wesela i studniówki — płatne."),
+          ("Korzystając z dozwolonego użytku, trzeba podać twórcę i źródło, w miarę istniejących możliwości.", "<b>Prawda.</b>")],
+ wideo="owi-o6"),
+
+dict(PF,
+ id="o7", tytul="Czas trwania praw i domena publiczna",
+ zajecia="wykład 8.11 · 22.11",
+ problem="Ile lat trwają prawa do utworu i od kiedy wolno go wydać bez licencji? Liczby: 70 lat, 50 lat, pełne lata kalendarzowe. Typowy materiał na pytanie prawda/fałsz.",
+ teoria="""<p>Wygasają <b>tylko prawa majątkowe</b>; osobiste trwają bez końca. Zasada: <b>70 lat od śmierci twórcy</b>, a przy współtwórcach — od śmierci tego, który przeżył pozostałych. Gdy twórca nieznany — od pierwszego rozpowszechnienia. Gdy prawa z mocy ustawy przysługują innej osobie (np. pracodawcy) — od rozpowszechnienia, a jeśli go nie było, od ustalenia.</p>
+<p><b>Utwór audiowizualny</b>: od śmierci najpóźniej zmarłej z osób: główny reżyser, autor scenariusza, autor dialogów, kompozytor muzyki do filmu. <b>Słowno-muzyczny</b>: od śmierci autora tekstu albo kompozytora (później zmarłego). <b>Utwory w częściach</b>: osobno dla każdej części. Czas liczy się w <b>pełnych latach następujących po roku zdarzenia</b> — czyli od 1 stycznia następnego roku.</p>
+<p><b>Domena publiczna</b> (pojęcie z common law, pierwotnie grunty na użytek publiczny): utwory z wygasłymi prawami majątkowymi — korzystasz bez opłat, ale z poszanowaniem praw osobistych (autor, tytuł). 1 stycznia 2027 r. wchodzą autorzy zmarli w 1956 r., m.in. twórca Kubusia Puchatka; w 2026 r. wszedł Einstein. W USA okresy są dłuższe (90–95 lat), wydłużane m.in. pod Myszkę Miki.</p>
+<p><b>Prawa pokrewne</b> do artystycznego wykonania (aktorzy, wokaliści, muzycy, tancerze, dyrygenci) wygasają po <b>50 latach</b> od końca roku wykonania — wcześniej niż autorskie.</p>""",
+ zapamietaj="<ul><li>majątkowe: 70 lat od śmierci (ostatniego) twórcy</li><li>liczysz od 1 stycznia roku po śmierci: rok śmierci + 71 = rok wejścia do domeny</li><li>osobiste nie wygasają</li><li>artystyczne wykonanie: 50 lat</li></ul>",
+ przyklad="Książkę napisało dwóch autorów. Pierwszy zmarł w 1950 r., drugi 15 marca 1955 r. Od kiedy wydasz ją bez licencji?",
+ kroki=[
+  ("<b>Krok 1.</b> Współtwórcy — liczy się śmierć tego, który przeżył pozostałych.", '<p class="wz">zdarzenie = <i class="n">śmierć drugiego autora, 1955</i></p>'),
+  ("<b>Krok 2.</b> Liczysz pełne lata następujące po roku zdarzenia — od 1 stycznia 1956.", '<p class="wz">start: <i class="n">1.01.1956</i></p>'),
+  ("<b>Krok 3.</b> 70 pełnych lat kończy się 31 grudnia 2025.", '<p class="wz">1956 + 70 − 1 = <i class="n">koniec 2025</i></p>'),
+  ("<b>Krok 4.</b> Prawa majątkowe wygasły — utwór w domenie publicznej. Osobiste dalej obowiązują.", '<p class="wz">od <i class="n">1.01.2026</i>: bez opłat, ale z nazwiskami autorów i tytułem</p>'),
+  ("<b>Odpowiedź.</b> Szybki wzór: rok śmierci + 71.", '<p class="wz"><i class="n">1955 + 71 = 2026 — od 1 stycznia 2026 r.</i></p>'),
+ ],
+ bledy=["Liczenie 70 lat od dnia śmierci — liczysz od 1 stycznia następnego roku.",
+        "„Po 70 latach wygasają wszystkie prawa” — tylko majątkowe; autora i tytuł nadal podajesz.",
+        "Przy współtwórcach liczenie od śmierci pierwszego — liczy się ostatni żyjący."],
+ pytania=[("Autor zmarł w 1956 r. Kiedy jego utwory wchodzą do domeny publicznej?", "1 stycznia 2027 r."),
+          ("Od czego liczysz 70 lat przy utworze audiowizualnym?", "Od śmierci najpóźniej zmarłej osoby z czterech: główny reżyser, scenarzysta, autor dialogów, kompozytor muzyki."),
+          ("Kto uczestniczy w procedurze poszukiwań autorów utworów osieroconych?", "Minister kultury.")],
+ zadania=[("Autorskie prawa majątkowe wygasają co do zasady po 70 latach od śmierci twórcy.", "<b>Prawda.</b>"),
+          ("Po wygaśnięciu praw majątkowych nie trzeba podawać autora utworu.", "<b>Fałsz.</b> Prawa osobiste trwają — autor i tytuł zostają."),
+          ("Przy utworze współautorskim 70 lat liczy się od śmierci współtwórcy, który przeżył pozostałych.", "<b>Prawda.</b>"),
+          ("Gdy twórca jest nieznany, 70 lat liczy się od pierwszego rozpowszechnienia.", "<b>Prawda.</b>"),
+          ("Termin ochrony liczy się od dokładnej daty śmierci twórcy.", "<b>Fałsz.</b> W pełnych latach następujących po roku zdarzenia."),
+          ("Prawa do artystycznego wykonania trwają dłużej niż autorskie prawa majątkowe.", "<b>Fałsz.</b> Wygasają po 50 latach — krócej.")],
+ wideo="owi-o7",
+ yt_dane={"yt_id": "Sfzl4NRzRCI", "start_s": 290, "tytul": "Twórca i współtwórcy. Jak długo chronimy utwory?", "kanal": "Intelektualni"}),
+
+dict(PF,
+ id="o8", tytul="Umowy: przeniesienie praw, licencja, projekt domu",
+ zajecia="wykład 8.11 · 22.11",
+ problem="Najważniejsza lekcja dla budowlańca. Kupiony projekt domu nie jest „twój na zawsze” — co do zasady wolno go zastosować do jednej budowy. A umowa bez wyraźnego „przenoszę” jest tylko licencją. Prowadzący: „Państwa może dotyczyć i powinna interesować”.",
+ egzamin="„Musicie pamiętać, że autorskie prawa majątkowe przenosimy tylko i wyłącznie w formie pisemnej” (22.11, 00:06:04). Domniemanie licencji: „to jest bardzo ważne” (00:27:48). „Muszą Państwo też odróżniać te dwie instytucje” — licencję i przeniesienie (00:32:40).",
+ teoria="""<p><b>Pola eksploatacji</b> to sposoby korzystania z utworu: utrwalanie, zwielokrotnianie, obrót, wyświetlanie, publiczne wykonanie, udostępnianie „w miejscu i czasie przez siebie wybranym” (internet). Ustawa wymienia je <b>przykładowo</b>. Umowa obejmuje <b>tylko pola w niej wymienione</b> i <b>tylko znane w chwili zawarcia</b>. Nieważna jest umowa o <b>wszystkie przyszłe utwory</b> twórcy — można natomiast objąć kilka jasno określonych utworów (np. serię). Prowadzący: można wpisać zobowiązanie autora do przeniesienia przyszłych, nowych pól (CD → DVD → Blu-ray).</p>
+<p><b>Przeniesienie praw majątkowych wymaga formy pisemnej pod rygorem nieważności</b> (art. 53). Mail czy komunikator (forma dokumentowa) — nie wystarczą. Działa forma wyższa (notariusz) i <b>kwalifikowany podpis elektroniczny</b> (np. przez mObywatel — do 5 dokumentów w miesiącu).</p>
+<p><b>Domniemanie licencji</b> (art. 65): jeśli umowa nie mówi wyraźnie o przeniesieniu — „upoważniamy do korzystania”, „zezwalamy”, nawet „przenosimy prawa do korzystania” — to <b>licencja</b>. Licencja domyślnie: <b>niewyłączna, na 5 lat, na terytorium państwa siedziby licencjobiorcy</b>. <b>Wyłączna</b> — licencjodawca nie udzieli innym tej samej licencji; wyłączny licencjobiorca sam dochodzi roszczeń o naruszenie. <b>Sublicencja</b> — tylko gdy umowa pozwala. Licencja na czas nieoznaczony: wypowiedzenie wg umowy, a bez tego — na rok naprzód na koniec roku kalendarzowego. Licencja na ponad 5 lat — po 5 latach uważa się ją za zawartą na czas nieoznaczony.</p>
+<p><b>Projekt architektoniczny</b> (art. 61): jeśli umowa nie stanowi inaczej, nabycie egzemplarza projektu daje prawo zastosowania go <b>do jednej budowy</b>. Przeniesienie praw pozwala budować wielokrotnie — dlatego zamówienia publiczne zwykle go wymagają.</p>""",
+ zapamietaj="<ul><li>przeniesienie praw: tylko na piśmie (art. 53), inaczej nieważne</li><li>brak wyraźnego „przenoszę” = licencja (art. 65)</li><li>licencja domyślnie: niewyłączna, 5 lat, kraj licencjobiorcy</li><li>umowa: tylko wymienione i znane pola</li><li>egzemplarz projektu = jedna budowa (art. 61)</li></ul>",
+ przyklad="Klient kupił w internetowym katalogu gotowy projekt domu i buduje go z tobą. Brat klienta chce postawić obok drugi, identyczny dom „z tych samych papierów”. Wolno?",
+ kroki=[
+  ("<b>Krok 1.</b> Co klient kupił? Egzemplarz projektu, nie prawa autorskie.", '<p class="wz">zakup z katalogu = <i class="n">egzemplarz projektu</i></p>'),
+  ("<b>Krok 2.</b> Jeśli umowa nie stanowi inaczej, egzemplarz projektu daje prawo do jednej budowy.", '<p class="wz">art. 61 → <i class="n">jedna budowa</i></p>'),
+  ("<b>Krok 3.</b> Sprawdź umowę z biurem. Czy jest wyraźne „przenoszę autorskie prawa majątkowe”, na piśmie? Bez tego — co najwyżej licencja.", '<p class="wz">brak wyraźnego przeniesienia → <i class="n">licencja, nie własność praw</i></p>'),
+  ("<b>Krok 4.</b> Dostosowanie projektu do działki brata to zmiany w cudzym utworze — opracowanie.", '<p class="wz">adaptacja → <i class="n">zgoda autora projektu</i> (sprawdź, czy umowa ją daje)</p>'),
+  ("<b>Odpowiedź.</b>", '<p class="wz"><i class="n">Nie z tych samych papierów. Brat kupuje własny egzemplarz projektu albo uzyskuje od biura zgodę na drugą budowę — na piśmie.</i></p>'),
+ ],
+ bledy=["„Umowa o przeniesienie praw mailem jest ważna” — nie, wymagana forma pisemna; mail to forma dokumentowa.",
+        "„Licencja domyślnie jest wyłączna i bezterminowa” — domyślnie niewyłączna, na 5 lat.",
+        "„Kupiony projekt mogę budować wielokrotnie” — egzemplarz = jedna budowa, chyba że umowa mówi inaczej."],
+ pytania=[("Jaką formę musi mieć umowa przeniesienia autorskich praw majątkowych?", "Pisemną pod rygorem nieważności (art. 53); wystarczy też podpis kwalifikowany lub forma notarialna."),
+          ("Umowa mówi „zezwalamy na korzystanie z projektu”. Przeniesienie czy licencja?", "Licencja — brak wyraźnego postanowienia o przeniesieniu."),
+          ("Czym różni się licencja wyłączna od niewyłącznej?", "Przy wyłącznej licencjodawca nie może udzielić innym licencji w tym samym zakresie.")],
+ zadania=[("Pola eksploatacji są wymienione w ustawie wyczerpująco.", "<b>Fałsz.</b> Przykładowo — „w szczególności”."),
+          ("Umowa przeniesienia autorskich praw majątkowych zawarta mailowo jest nieważna.", "<b>Prawda.</b> Wymagana forma pisemna."),
+          ("Umowa może przenieść prawa do wszystkich przyszłych utworów twórcy.", "<b>Fałsz.</b> Taki zapis jest nieważny; można objąć kilka jasno określonych utworów."),
+          ("Jeśli umowa nie mówi wyraźnie o przeniesieniu praw, uważa się, że twórca udzielił licencji.", "<b>Prawda.</b> Domniemanie licencji."),
+          ("Nabycie egzemplarza projektu architektonicznego uprawnia do jednej budowy, o ile umowa nie stanowi inaczej.", "<b>Prawda.</b>"),
+          ("Licencjobiorca może udzielić sublicencji, nawet gdy umowa o tym milczy.", "<b>Fałsz.</b> Sublicencja tylko, gdy pozwala na nią umowa.")],
+ wideo="owi-o8",
+ yt_dane={"yt_id": "mVPU8Ytycxc", "start_s": 60, "tytul": "Prawo zastosowania projektu do jednej budowy", "kanal": "Spółka Budowlana"}),
+
+dict(PF,
+ id="o9", tytul="Umowa o utwór: termin, wady, odstąpienie",
+ zajecia="wykład 22.11",
+ problem="Zamówiłeś projekt przebudowy. Architekt się spóźnia, potem oddaje z błędami. Ustawa daje gotową ścieżkę: dodatkowy termin, odstąpienie albo obniżka — i zegar 6 miesięcy, po którym tracisz roszczenia.",
+ egzamin="O wyłączeniu odstąpienia z uwagi na interesy twórcze: dotyczy sytuacji, „która z Państwa punktu widzenia jest istotna” — utworów architektonicznych (22.11, 00:20:42).",
+ teoria="""<p><b>Termin</b>: ten z umowy; gdy go brak — „niezwłocznie po ukończeniu”. Przy zwłoce zamawiający wyznacza <b>dodatkowy termin z zagrożeniem odstąpienia</b>, a po jego bezskutecznym upływie odstępuje. <b>Odstąpienie</b> działa od początku — strony zwracają sobie wszystkie świadczenia.</p>
+<p><b>Usterki</b> (wady do naprawienia): termin na usunięcie, potem odstąpienie albo obniżenie wynagrodzenia — przy czym twórca <b>zawsze zachowuje 25% wynagrodzenia umownego</b>. <b>Wady prawne</b> (nieusuwalne) — przede wszystkim <b>plagiat</b>. Utwory z AI to otwarte pytanie; zdaniem prowadzącego autorem jest ten, kto napisał prompt.</p>
+<p><b>Przyjęcie utworu</b>: jeśli w ciągu <b>6 miesięcy od dostarczenia</b> zamawiający nie zawiadomi twórcy o przyjęciu, odmowie lub żądaniu zmian — utwór jest przyjęty, a roszczenia z wad wygasają. Przepis względnie dyspozytywny.</p>
+<p><b>Odstąpienie przez twórcę z uwagi na istotne interesy twórcze</b> — możliwe nawet po dostarczeniu; interes nie może być wyłącznie finansowy; twórca zabezpiecza koszty nabywcy, a gdy znów chce rozpowszechniać utwór, najpierw proponuje go temu samemu nabywcy. <b>Nie dotyczy utworów architektonicznych, architektoniczno-urbanistycznych i audiowizualnych</b> — budynku nikt nie rozbierze, bo architekt zmienił zdanie.</p>
+<p><b>Brak rozpowszechnienia</b> przez nabywcę w umówionym terminie: twórca może odstąpić lub wypowiedzieć i żądać odszkodowania po bezskutecznym dodatkowym terminie <b>nie krótszym niż 6 miesięcy</b> (ma sens przy wynagrodzeniu prowizyjnym). <b>Nadzór autorski</b>: poprawki przed rozpowszechnieniem, bez dodatkowego wynagrodzenia; niezbędne zmiany niezależne od autora — koszt nabywcy, pozostałe — autora; brak nadzoru = zgoda na rozpowszechnienie.</p>""",
+ zapamietaj="<ul><li>zwłoka → dodatkowy termin → odstąpienie (zwrot świadczeń)</li><li>usterki → termin → odstąpienie lub obniżka; twórcy zostaje min. 25%</li><li>plagiat = wada prawna</li><li>6 miesięcy milczenia = przyjęcie, koniec roszczeń z wad</li><li>architekt nie odstąpi „z interesów twórczych”</li></ul>",
+ przyklad="Zamówiłeś projekt przebudowy domu. Termin z umowy minął; architekt oddał projekt dwa miesiące później z błędami w rzutach. Co robisz, krok po kroku?",
+ kroki=[
+  ("<b>Krok 1.</b> Zwłoka: wyznacz na piśmie dodatkowy termin z zagrożeniem odstąpienia.", '<p class="wz">termin minął → <i class="n">dodatkowy termin + zagrożenie odstąpieniem</i></p>'),
+  ("<b>Krok 2.</b> Projekt przyszedł z błędami — to usterki. Wyznacz termin na ich usunięcie.", '<p class="wz">usterki → <i class="n">termin na poprawki</i></p>'),
+  ("<b>Krok 3.</b> Nie poprawił: wybierasz odstąpienie albo obniżkę.", '<p class="wz">obniżka → <i class="n">architektowi zostaje min. 25% wynagrodzenia</i></p>'),
+  ("<b>Krok 4.</b> Pilnuj zegara: 6 miesięcy od dostarczenia bez reakcji = przyjęcie i koniec roszczeń.", '<p class="wz">reaguj <i class="n">przed upływem 6 miesięcy</i></p>'),
+  ("<b>Krok 5.</b> Dom stoi, a architekt chce odstąpić z „istotnych interesów twórczych”?", '<p class="wz"><i class="n">Nie może — to utwór architektoniczny.</i></p>'),
+ ],
+ bledy=["„Po obniżce za usterki twórca może dostać 0 zł” — zawsze zachowuje 25%.",
+        "„Przyjęcie następuje po 14 dniach milczenia” — po 6 miesiącach.",
+        "„Twórca może odstąpić od każdej umowy z uwagi na interesy twórcze” — nie przy utworach architektonicznych i audiowizualnych; i nie z powodów wyłącznie finansowych."],
+ pytania=[("Co jest podstawową wadą prawną utworu?", "Plagiat."),
+          ("Jaki jest skutek odstąpienia od umowy?", "Umowa przestaje wiązać od początku; strony zwracają sobie świadczenia."),
+          ("Do jakich utworów nie stosuje się odstąpienia z uwagi na istotne interesy twórcze?", "Architektonicznych, architektoniczno-urbanistycznych i audiowizualnych.")],
+ zadania=[("Gdy umowa nie określa terminu, utwór dostarcza się niezwłocznie po ukończeniu.", "<b>Prawda.</b>"),
+          ("Przy obniżeniu wynagrodzenia za usterki twórca zachowuje co najmniej 25% wynagrodzenia umownego.", "<b>Prawda.</b>"),
+          ("Plagiat jest usterką, którą można usunąć w dodatkowym terminie.", "<b>Fałsz.</b> To wada prawna — nieusuwalna."),
+          ("Jeśli zamawiający milczy 6 miesięcy od dostarczenia, utwór uważa się za przyjęty.", "<b>Prawda.</b> Wygasają też roszczenia z tytułu wad."),
+          ("Architekt może odstąpić od umowy po wybudowaniu domu z uwagi na istotne interesy twórcze.", "<b>Fałsz.</b> Ten przepis nie dotyczy utworów architektonicznych."),
+          ("Istotnym interesem twórczym może być wyłącznie chęć uzyskania wyższego wynagrodzenia.", "<b>Fałsz.</b> Interes nie może być wyłącznie finansowy.")],
+ wideo="owi-o9"),
+
+dict(PF,
+ id="o10", tytul="Naruszenia: roszczenia, kary, wizerunek",
+ zajecia="wykład 22.11",
+ problem="Co grozi za użycie cudzego utworu albo czyjejś twarzy bez zgody — i czego możesz żądać, gdy ktoś skopiuje twoje? Cywilnie: zaniechanie, usunięcie skutków, pieniądze. Karnie: do 2, 3 albo 5 lat.",
+ teoria="""<p><b>Prawa osobiste</b>: działać można już przy <b>zagrożeniu</b> — żądasz zaniechania (zwykle wezwanie). Po naruszeniu — <b>usunięcie skutków</b>, np. publiczne oświadczenie o odpowiedniej treści i formie. Określ je dokładnie (tytuł, strona, wielkość, czcionka, ramka); inaczej przeprosiny wylądują w rubryce „kupię psa”. Przy <b>zawinionym</b> naruszeniu — zadośćuczynienie albo suma na cel społeczny. Po śmierci twórcy praw osobistych bronią (jeśli nie wyraził innej woli) kolejno: małżonek, zstępni, rodzice, rodzeństwo, zstępni rodzeństwa.</p>
+<p><b>Prawa majątkowe</b> (wymagają dokonanego naruszenia): zaniechanie, usunięcie skutków, naprawienie szkody — <b>na zasadach ogólnych</b> (wina, związek przyczynowy, wysokość szkody) <b>albo</b> zapłata <b>dwukrotności stosownego wynagrodzenia</b> (przy winie trzykrotności — tę <b>TK uznał za niekonstytucyjną</b>); do tego wydanie uzyskanych korzyści i ogłoszenie w prasie. Torrenty: nielegalne jest przede wszystkim <b>udostępnianie</b>, a klient torrent pobiera i udostępnia jednocześnie.</p>
+<p><b>Wizerunek</b>: rozpowszechnianie wymaga zgody. Wyjątki: osoba dostała zapłatę za pozowanie; osoba powszechnie znana, wizerunek w związku z funkcją publiczną; osoba jako szczegół całości (zgromadzenie, krajobraz, impreza publiczna). Samo <b>utrwalenie</b> (zrobienie zdjęcia) zasadniczo nie jest nielegalne — problemem jest <b>rozpowszechnianie</b>.</p>
+<p><b>Odpowiedzialność karna</b>: plagiat (przywłaszczenie autorstwa) — grzywna, ograniczenie wolności albo do 3 lat; rozpowszechnianie bez nazwiska twórcy lub zniekształcenie utworu — do 3 lat; rozpowszechnianie bez uprawnienia — do 2 lat (więcej, gdy to stałe źródło dochodu); nielegalne utrwalanie — do 2 lat; paserstwo — do 5 lat.</p>""",
+ zapamietaj="<ul><li>osobiste: już przy zagrożeniu; zadośćuczynienie tylko przy winie</li><li>majątkowe: szkoda na zasadach ogólnych albo 2× stawki (3× — niekonstytucyjne)</li><li>torrent: nielegalne udostępnianie</li><li>wizerunek: zgoda na rozpowszechnianie; 3 wyjątki</li><li>kary: plagiat 3 · bez nazwiska 3 · bez uprawnienia 2 · paserstwo 5</li></ul>",
+ przyklad="Wrzucasz na fanpage firmy post z realizacji: na zdjęciu widać właścicielkę mieszkania, obok wizualizacja projektantki wnętrz — bez jej nazwiska. Co naruszasz i czego mogą żądać?",
+ kroki=[
+  ("<b>Krok 1.</b> Zdjęcie klientki — samo zrobienie jest w porządku, publikacja to rozpowszechnianie wizerunku.", '<p class="wz">publikacja → <i class="n">potrzebna zgoda klientki</i></p>'),
+  ("<b>Krok 2.</b> Czy łapie się na wyjątek? Nie jest osobą publiczną, nie jest szczegółem tłumu, nie dostała zapłaty za pozowanie.", '<p class="wz">wyjątki → <i class="n">żaden nie pasuje</i></p>'),
+  ("<b>Krok 3.</b> Wizualizacja to utwór projektantki. Brak nazwiska narusza prawo do autorstwa; publikacja bez zgody — prawa majątkowe.", '<p class="wz">naruszenie <i class="n">osobistych i majątkowych</i></p>'),
+  ("<b>Krok 4.</b> Czego może żądać projektantka?", '<p class="wz"><i class="n">usunięcia posta, oświadczenia, odszkodowania (zasady ogólne albo 2× stawki licencji)</i></p>'),
+  ("<b>Odpowiedź.</b>", '<p class="wz"><i class="n">Przed publikacją: zgoda klientki na wizerunek i zgoda projektantki + jej nazwisko pod wizualizacją. Najprościej — wpisać to do umowy z klientem i z projektantką.</i></p>'),
+ ],
+ bledy=["„Zrobienie komuś zdjęcia bez zgody jest nielegalne” — problemem jest rozpowszechnianie, nie utrwalenie.",
+        "„Za naruszenie zawsze można żądać trzykrotności” — TK uznał trzykrotność za niekonstytucyjną.",
+        "„Przy torrentach nielegalne jest pobieranie” — prowadzący: nielegalne jest udostępnianie."],
+ pytania=[("Kiedy można działać w obronie praw osobistych — dopiero po naruszeniu?", "Nie — już przy zagrożeniu naruszeniem (żądanie zaniechania)."),
+          ("Kto pierwszy broni praw osobistych zmarłego twórcy?", "Małżonek; potem zstępni, rodzice, rodzeństwo, zstępni rodzeństwa."),
+          ("Wymień trzy wyjątki od zgody na rozpowszechnianie wizerunku.", "Zapłata za pozowanie; osoba powszechnie znana w związku z funkcją publiczną; osoba jako szczegół całości (zgromadzenie, krajobraz, impreza publiczna).")],
+ zadania=[("Ochrony praw osobistych można żądać już w razie zagrożenia ich naruszeniem.", "<b>Prawda.</b>"),
+          ("Odszkodowanie za naruszenie praw majątkowych można liczyć jako dwukrotność stosownego wynagrodzenia.", "<b>Prawda.</b> Albo na zasadach ogólnych."),
+          ("Trybunał Konstytucyjny uznał żądanie trzykrotności wynagrodzenia za zgodne z Konstytucją.", "<b>Fałsz.</b> Uznał je za niekonstytucyjne."),
+          ("Rozpowszechnianie wizerunku osoby, która dostała zapłatę za pozowanie, nie wymaga jej zgody.", "<b>Prawda.</b> Chyba że osoba wyraźnie zastrzegła inaczej."),
+          ("Za plagiat grozi kara pozbawienia wolności do 3 lat.", "<b>Prawda.</b> Albo grzywna lub ograniczenie wolności."),
+          ("Paserstwo w prawie autorskim zagrożone jest łagodniej niż plagiat.", "<b>Fałsz.</b> Paserstwo — do 5 lat, plagiat — do 3.")],
+ wideo="owi-o10"),
+]

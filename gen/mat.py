@@ -4,6 +4,9 @@ Kroki przykładu: (podpis, wzór_html). W wzorze <i class="n">…</i> = to, co d
 Wycinki: klucz do wideo.json (Drive), YouTube: klucz do yt.json.
 """
 
+META = dict(slug="matematyka", nazwa="Matematyka I", opis="semestr 1, dr Krasińska · egzamin stacjonarny",
+            stopka="Egzamin stacjonarny: pochodne 3–4 funkcji, wzory wolno mieć, kartka A4 z obu stron. Kolokwium online: tautologia (p, q).")
+
 T = lambda wiersze, nowa=None: (  # tabela prawdy; nowa = indeks zielonej kolumny
     '<table class="tab">' + "".join(
         "<tr>" + "".join(

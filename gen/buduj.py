@@ -7,7 +7,9 @@ import os, re, json, html, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KOD = os.path.dirname(ROOT)
 URL = "https://piotrdacjusz.github.io/studia-nauka/"
-from mat import LEKCJE
+import importlib
+# przedmioty z własnymi lekcjami w tym repo (moduł gen/<slug>.py: META + LEKCJE); kolejność = kolejność w kolejce
+MODULY = ["mat", "rysunek", "bhp", "ti", "owi"]
 
 CSS = """body{margin:0;font:17px/1.6 -apple-system,system-ui,sans-serif;background:#f4f3ef;color:#1b1b1b;-webkit-text-size-adjust:100%}
 header{background:#1f4e3d;color:#fff;padding:14px 16px}header h1{margin:0;font-size:21px;line-height:1.3}header p{margin:4px 0 0;opacity:.85;font-size:14px}
@@ -38,20 +40,23 @@ def strona(tytul, naglowek, podtytul, tresc, skrypt=""):
 ZNACZ = "try{var k='studia-nauka-ok',o=JSON.parse(localStorage.getItem(k)||'{}');%s}catch(e){}"
 
 
-def lekcja(L, i, wid, yt):
+def lekcja(M, LEKCJE, i, wid, yt):
+    L, slug = LEKCJE[i], M["slug"]
     h = [f'<section><h3>Problem</h3><p>{L["problem"]}</p>']
     if L.get("egzamin"):
         h.append(f'<div class="egz">🎯 <b>Egzamin / kolokwium:</b> {L["egzamin"]}</div>')
-    w = wid.get(L["wideo"])
+    w = wid.get(L.get("wideo", ""))
     if w and w.get("drive_id"):
         h.append(f'<h3>Z zajęć ({L["zajecia"]})</h3><div class="wid">🎬 {w["tytul"]} · {w["min"]:.0f} min, przycięte, 1,2×'
                  f'<div class="ram"><iframe src="https://drive.google.com/file/d/{w["drive_id"]}/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div>'
                  f'<p class="mala"><a href="https://drive.google.com/file/d/{w["drive_id"]}/view" target="_blank" rel="noopener">Nie gra? Otwórz w Google Drive ↗</a> · źródło: {w["zrodlo"]}</p></div>')
     h.append(f'<h3>Teoria w pigułce</h3>{L["teoria"]}<div class="zap"><b>Zapamiętaj</b>{L["zapamietaj"]}</div>')
-    h.append(f'<h3>Przykład krok po kroku</h3><p><b>{L["przyklad"]}</b></p>')
-    h += [f'<div class="krok"><p>{p}</p>{wz}</div>' for p, wz in L["kroki"]]
-    h.append('<h3>Typowe błędy</h3><ul class="bl">' + "".join(f"<li>{b}</li>" for b in L["bledy"]) + '</ul>')
-    y = yt.get(L["yt"])
+    if L.get("kroki"):
+        h.append(f'<h3>{L.get("kroki_naglowek", "Przykład krok po kroku")}</h3><p><b>{L["przyklad"]}</b></p>')
+        h += [f'<div class="krok"><p>{p}</p>{wz}</div>' for p, wz in L["kroki"]]
+    if L.get("bledy"):
+        h.append(f'<h3>{L.get("bledy_naglowek", "Typowe błędy")}</h3><ul class="bl">' + "".join(f"<li>{b}</li>" for b in L["bledy"]) + '</ul>')
+    y = L.get("yt_dane") or yt.get(L.get("yt", ""))
     if y and y.get("yt_id"):
         s = int(y.get("start_s") or 0)
         h.append(f'<h3>Inaczej wytłumaczone</h3><div class="wid">▶️ {html.escape(y["tytul"])} ({html.escape(y["kanal"])}) — od {s // 60}:{s % 60:02d}'
@@ -59,15 +64,16 @@ def lekcja(L, i, wid, yt):
                  f'<p class="mala"><a href="https://www.youtube.com/watch?v={y["yt_id"]}&t={s}s" target="_blank" rel="noopener">Otwórz w YouTube od {s // 60}:{s % 60:02d} ↗</a></p></div>')
     h.append('<h3>Pytania kontrolne</h3>' + "".join(
         f'<div class="zad">{q}<details><summary>Odpowiedź</summary>{a}</details></div>' for q, a in L["pytania"]))
-    h.append('<h3>Zadania do przećwiczenia</h3><p class="mala">Na kartce, potem sprawdź. Zdjęcie zeszytu + „sprawdź” w rozmowie 18 = ocena zadanie po zadaniu.</p>' + "".join(
-        f'<div class="zad"><b>{n}.</b> {q}<details><summary>Rozwiązanie</summary>{a}</details></div>' for n, (q, a) in enumerate(L["zadania"], 1)))
+    if L.get("zadania"):
+        h.append(f'<h3>{L.get("zadania_naglowek", "Zadania do przećwiczenia")}</h3><p class="mala">{L.get("zadania_opis", "Na kartce, potem sprawdź. Zdjęcie zeszytu + „sprawdź” w rozmowie 18 = ocena zadanie po zadaniu.")}</p>' + "".join(
+            f'<div class="zad"><b>{n}.</b> {q}<details><summary>Rozwiązanie</summary>{a}</details></div>' for n, (q, a) in enumerate(L["zadania"], 1)))
     h.append('</section>')
     nav = '<div class="nav">' + (f'<a href="{LEKCJE[i-1]["id"]}.html">← {LEKCJE[i-1]["tytul"]}</a>' if i else '') + \
           '<a href="index.html">☰ spis</a>' + \
           (f'<a href="{LEKCJE[i+1]["id"]}.html">{LEKCJE[i+1]["tytul"]} →</a>' if i + 1 < len(LEKCJE) else '') + '</div>'
-    return strona(f'Matematyka {i+1}. {L["tytul"]}', f'Matematyka I · lekcja {i+1}<br>{L["tytul"]}',
+    return strona(f'{M["nazwa"]} {i+1}. {L["tytul"]}', f'{M["nazwa"]} · lekcja {i+1}<br>{L["tytul"]}',
                   f'<a href="../">studia-nauka</a> · {L["zajecia"]}', "".join(h) + nav,
-                  ZNACZ % f"o['matematyka/{L['id']}']=1;localStorage.setItem(k,JSON.stringify(o))")
+                  ZNACZ % f"o['{slug}/{L['id']}']=1;localStorage.setItem(k,JSON.stringify(o))")
 
 
 def spis_z(repo):
@@ -79,11 +85,23 @@ def spis_z(repo):
 def main():
     wid = json.load(open(os.path.join(ROOT, "gen", "wideo.json")))
     yt = json.load(open(os.path.join(ROOT, "gen", "yt.json")))
-    for i, L in enumerate(LEKCJE):
-        open(os.path.join(ROOT, "matematyka", f'{L["id"]}.html'), "w").write(lekcja(L, i, wid, yt))
-    PRZ = [
-        dict(nazwa="Matematyka I", opis="egzamin stacjonarny · dr Krasińska",
-             lekcje=[(f'{i+1}. {L["tytul"]}', URL + f'matematyka/{L["id"]}.html', f'matematyka/{L["id"]}') for i, L in enumerate(LEKCJE)]),
+    PRZ = []
+    for nazwa_mod in MODULY:
+        if not os.path.exists(os.path.join(ROOT, "gen", nazwa_mod + ".py")):
+            continue
+        mod = importlib.import_module(nazwa_mod)
+        M, LEK = mod.META, mod.LEKCJE
+        os.makedirs(os.path.join(ROOT, M["slug"]), exist_ok=True)
+        for i in range(len(LEK)):
+            open(os.path.join(ROOT, M["slug"], f'{LEK[i]["id"]}.html'), "w").write(lekcja(M, LEK, i, wid, yt))
+        spis = "".join(f'<li><a data-k="{L["id"]}" href="{L["id"]}.html">{i+1}. {L["tytul"]}</a> <span class="mala">({L["zajecia"]})</span></li>' for i, L in enumerate(LEK))
+        open(os.path.join(ROOT, M["slug"], "index.html"), "w").write(strona(
+            f'{M["nazwa"]} — nauka', M["nazwa"], f'<a href="../">studia-nauka</a> · {M["opis"]}',
+            f'<section><h2>Lekcje</h2><ol class="lis" style="list-style:none;padding:0">{spis}</ol><p class="mala">{M.get("stopka", "")}</p></section>',
+            ZNACZ % ("[].forEach.call(document.querySelectorAll('[data-k]'),function(a){if(o['" + M["slug"] + "/'+a.dataset.k])a.classList.add('ok')})")))
+        PRZ.append(dict(nazwa=M["nazwa"], opis=M["opis"],
+                        lekcje=[(f'{i+1}. {L["tytul"]}', URL + f'{M["slug"]}/{L["id"]}.html', f'{M["slug"]}/{L["id"]}') for i, L in enumerate(LEK)]))
+    PRZ[1:1] = [
         dict(nazwa="Chemia", opis="egzamin · dr Jaworska",
              lekcje=[(f"{n}. {t}", f"https://piotrdacjusz.github.io/chemia-nauka/#{i}", f"chemia/{i}") for n, (i, t) in enumerate(spis_z("chemia-nauka"), 1)]),
         dict(nazwa="Geometria wykreślna I", opis="kolokwium oddane 20.12 · H. Zubrowicz",
@@ -97,12 +115,6 @@ def main():
                 t, u, key = p["lekcje"][k]
                 kol.append(dict(przedmiot=p["nazwa"], tytul=t, url=u, klucz=key))
     json.dump(kol, open(os.path.join(ROOT, "kolejka.json"), "w"), ensure_ascii=False, indent=1)
-    spis = "".join(f'<li><a data-k="{L["id"]}" href="{L["id"]}.html">{i+1}. {L["tytul"]}</a> <span class="mala">({L["zajecia"]})</span></li>' for i, L in enumerate(LEKCJE))
-    open(os.path.join(ROOT, "matematyka", "index.html"), "w").write(strona(
-        "Matematyka I — nauka", "Matematyka I", '<a href="../">studia-nauka</a> · semestr 1, dr Krasińska',
-        f'<section><h2>Lekcje</h2><ol class="lis" style="list-style:none;padding:0">{spis}</ol>'
-        '<p class="mala">Egzamin stacjonarny: pochodne 3–4 funkcji, wzory wolno mieć, kartka A4 z obu stron. Kolokwium online: tautologia (p, q).</p></section>',
-        ZNACZ % "[].forEach.call(document.querySelectorAll('[data-k]'),function(a){if(o['matematyka/'+a.dataset.k])a.classList.add('ok')})"))
     bloki = "".join(
         f'<section><h2>{p["nazwa"]}</h2><p class="mala">{p["opis"]}</p><ol class="lis">' +
         "".join(f'<li><a data-k="{key}" href="{u}">{html.escape(re.sub(r"^[0-9]+[.] ", "", t))}</a></li>' for t, u, key in p["lekcje"]) + '</ol></section>'
@@ -110,11 +122,11 @@ def main():
     open(os.path.join(ROOT, "index.html"), "w").write(strona(
         "Studia — nauka", "Budownictwo ULT · semestr 1", "podręczniki przedmiotów, lekcja na dziś",
         '<a class="dzis" href="dzis.html">▶ Lekcja na dziś</a>'
-        '<p class="mala">Kolejka idzie po kolei przez przedmioty; nowa lekcja codziennie rano i po starcie Maxa. Pozostałe przedmioty dochodzą po akcepcie wzoru (Matematyka).</p>' + bloki,
+        '<p class="mala">Kolejka idzie po kolei przez przedmioty; nowa lekcja codziennie rano i po starcie Maxa.</p>' + bloki,
         ZNACZ % "[].forEach.call(document.querySelectorAll('[data-k]'),function(a){if(o[a.dataset.k])a.classList.add('ok')})"))
     if not os.path.exists(os.path.join(ROOT, "dzis.html")):
         dzis(kol[0], 1, len(kol))
-    print(f"{len(LEKCJE)} lekcji matematyki, kolejka {len(kol)}")
+    print(", ".join(f'{p["nazwa"]} {len(p["lekcje"])}' for p in PRZ), f"— kolejka {len(kol)}")
 
 
 def dzis(poz, nr, ile):
