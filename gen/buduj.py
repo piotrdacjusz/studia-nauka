@@ -3,7 +3,7 @@
   cd gen && python3 buduj.py
 Wideo z zajęć: wideo.json (Drive), YouTube od minuty: yt.json. Chemia i GW zostają w swoich repo — biorę spis z ich index.html.
 """
-import os, re, json, html
+import os, re, json, html, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KOD = os.path.dirname(ROOT)
 URL = "https://piotrdacjusz.github.io/studia-nauka/"
@@ -123,7 +123,7 @@ def dzis(poz, nr, ile):
     open(os.path.join(ROOT, "dzis.html"), "w").write(
         f'<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         f'<title>Lekcja na dziś</title></head><body style="font:18px system-ui;padding:20px">'
-        f'<p>Lekcja {nr}/{ile}: <a href="{u}">{html.escape(poz["przedmiot"])} — {html.escape(poz["tytul"])}</a></p>'
+        f'<p>{datetime.date.today():%d.%m} · lekcja {nr}/{ile}: <a href="{u}">{html.escape(poz["przedmiot"])} — {html.escape(poz["tytul"])}</a></p>'
         f'<script>{ZNACZ % ("o[" + json.dumps(poz["klucz"]) + "]=1;localStorage.setItem(k,JSON.stringify(o))")}'
         f'location.replace({json.dumps(u)})</script></body></html>')
 
