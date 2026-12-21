@@ -2,6 +2,7 @@
 
   python3 fragmenty.py <slug> "<Nazwa folderu na Drive, np. BHP fragmenty>"
 Pomija wycinki, które już są w wideo.json z drive_id. Drive ID czyta z xattr montowanego Drive (czeka do ~30 min na synchronizację).
+Przebiegi odpalaj po kolei (cięcie zjada CPU); zapis wideo.json i tak dokłada tylko własne klucze.
 """
 import os, sys, json, shutil, subprocess, time
 
@@ -43,7 +44,10 @@ def main():
         if all(wid[k].get("drive_id") for k, _ in czeka):
             break
         time.sleep(15)
-    json.dump(wid, open(wpath, "w"), ensure_ascii=False, indent=1)
+    swieze = json.load(open(wpath))  # inny przebieg mógł w międzyczasie dopisać swoje klucze
+    swieze.update({k: wid[k] for k, _ in czeka})
+    json.dump(swieze, open(wpath + ".tmp", "w"), ensure_ascii=False, indent=1)
+    os.replace(wpath + ".tmp", wpath)
     brak = [k for k, _ in czeka if not wid[k].get("drive_id")]
     print(f"{slug}: {len(czeka)} nowych wycinków" + (f", bez drive_id: {brak}" if brak else ""))
 
