@@ -1,0 +1,164 @@
+[
+ {
+  "przedmiot": "Matematyka I",
+  "tytul": "1. Tautologia — metoda zero-jedynkowa",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m1.html",
+  "klucz": "matematyka/m1"
+ },
+ {
+  "przedmiot": "Chemia",
+  "tytul": "1. Typ wiązania z różnicy elektroujemności",
+  "url": "https://piotrdacjusz.github.io/chemia-nauka/#r1",
+  "klucz": "chemia/r1"
+ },
+ {
+  "przedmiot": "Geometria wykreślna I",
+  "tytul": "1. Rzuty Monge'a, czyli podłoga i ściana",
+  "url": "https://piotrdacjusz.github.io/gw-nauka/#r1",
+  "klucz": "gw/r1"
+ },
+ {
+  "przedmiot": "Matematyka I",
+  "tytul": "2. Skrócona metoda zero-jedynkowa",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m2.html",
+  "klucz": "matematyka/m2"
+ },
+ {
+  "przedmiot": "Chemia",
+  "tytul": "2. Jony z układu okresowego i wzór związku",
+  "url": "https://piotrdacjusz.github.io/chemia-nauka/#r2",
+  "klucz": "chemia/r2"
+ },
+ {
+  "przedmiot": "Geometria wykreślna I",
+  "tytul": "2. Kreska jest płaszczyzną",
+  "url": "https://piotrdacjusz.github.io/gw-nauka/#r2",
+  "klucz": "gw/r2"
+ },
+ {
+  "przedmiot": "Matematyka I",
+  "tytul": "3. Działania na zbiorach i przedziałach",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m3.html",
+  "klucz": "matematyka/m3"
+ },
+ {
+  "przedmiot": "Chemia",
+  "tytul": "3. Polarność cząsteczki: wiązania i geometria",
+  "url": "https://piotrdacjusz.github.io/chemia-nauka/#r3",
+  "klucz": "chemia/r3"
+ },
+ {
+  "przedmiot": "Geometria wykreślna I",
+  "tytul": "3. Przebicie prostej z płaską figurą",
+  "url": "https://piotrdacjusz.github.io/gw-nauka/#r3",
+  "klucz": "gw/r3"
+ },
+ {
+  "przedmiot": "Matematyka I",
+  "tytul": "4. Własności relacji",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m4.html",
+  "klucz": "matematyka/m4"
+ },
+ {
+  "przedmiot": "Chemia",
+  "tytul": "4. Oddziaływania między cząsteczkami",
+  "url": "https://piotrdacjusz.github.io/chemia-nauka/#r4",
+  "klucz": "chemia/r4"
+ },
+ {
+  "przedmiot": "Geometria wykreślna I",
+  "tytul": "4. Przebicie prostej z bryłą",
+  "url": "https://piotrdacjusz.github.io/gw-nauka/#r4",
+  "klucz": "gw/r4"
+ },
+ {
+  "przedmiot": "Matematyka I",
+  "tytul": "5. Funkcja: iniekcja, suriekcja, bijekcja",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m5.html",
+  "klucz": "matematyka/m5"
+ },
+ {
+  "przedmiot": "Chemia",
+  "tytul": "5. Budowa atomu: protony, neutrony, elektrony",
+  "url": "https://piotrdacjusz.github.io/chemia-nauka/#r5",
+  "klucz": "chemia/r5"
+ },
+ {
+  "przedmiot": "Geometria wykreślna I",
+  "tytul": "5. Przenikanie dwóch trójkątów",
+  "url": "https://piotrdacjusz.github.io/gw-nauka/#r5",
+  "klucz": "gw/r5"
+ },
+ {
+  "przedmiot": "Matematyka I",
+  "tytul": "6. Granica ciągu",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m6.html",
+  "klucz": "matematyka/m6"
+ },
+ {
+  "przedmiot": "Chemia",
+  "tytul": "6. Konfiguracja elektronowa",
+  "url": "https://piotrdacjusz.github.io/chemia-nauka/#r6",
+  "klucz": "chemia/r6"
+ },
+ {
+  "przedmiot": "Geometria wykreślna I",
+  "tytul": "6. Widoczność",
+  "url": "https://piotrdacjusz.github.io/gw-nauka/#r6",
+  "klucz": "gw/r6"
+ },
+ {
+  "przedmiot": "Matematyka I",
+  "tytul": "7. Szeregi: warunek konieczny, d'Alembert, Cauchy",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m7.html",
+  "klucz": "matematyka/m7"
+ },
+ {
+  "przedmiot": "Chemia",
+  "tytul": "7. Układ okresowy i trendy",
+  "url": "https://piotrdacjusz.github.io/chemia-nauka/#r7",
+  "klucz": "chemia/r7"
+ },
+ {
+  "przedmiot": "Geometria wykreślna I",
+  "tytul": "7. Przenikanie z graniastosłupem stojącym na π₁",
+  "url": "https://piotrdacjusz.github.io/gw-nauka/#r7",
+  "klucz": "gw/r7"
+ },
+ {
+  "przedmiot": "Matematyka I",
+  "tytul": "8. Pochodna: definicja, styczna, wzory",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m8.html",
+  "klucz": "matematyka/m8"
+ },
+ {
+  "przedmiot": "Chemia",
+  "tytul": "8. Reakcje i bilansowanie równań",
+  "url": "https://piotrdacjusz.github.io/chemia-nauka/#r8",
+  "klucz": "chemia/r8"
+ },
+ {
+  "przedmiot": "Geometria wykreślna I",
+  "tytul": "8. Obroty i rzeczywista długość odcinka",
+  "url": "https://piotrdacjusz.github.io/gw-nauka/#r8",
+  "klucz": "gw/r8"
+ },
+ {
+  "przedmiot": "Matematyka I",
+  "tytul": "9. Pochodna iloczynu, ilorazu i funkcji złożonej",
+  "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m9.html",
+  "klucz": "matematyka/m9"
+ },
+ {
+  "przedmiot": "Chemia",
+  "tytul": "9. Mol, masa molowa, objętość molowa",
+  "url": "https://piotrdacjusz.github.io/chemia-nauka/#r9",
+  "klucz": "chemia/r9"
+ },
+ {
+  "przedmiot": "Geometria wykreślna I",
+  "tytul": "9. Kolokwium 20.12 — wariant 2",
+  "url": "https://piotrdacjusz.github.io/gw-nauka/#r9",
+  "klucz": "gw/r9"
+ }
+]
