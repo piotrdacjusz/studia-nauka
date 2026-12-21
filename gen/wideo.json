@@ -1,1 +1,65 @@
-{}
+{
+ "m1": {
+  "plik": "Matematyka – tautologia metodą zero-jedynkową (ćwiczenia 17.10).mp4",
+  "tytul": "Ćwiczenia 17.10: tabele spójników i sprawdzanie tautologii",
+  "zrodlo": "matematyka-2026-10-17-teams-1136 00:21:00–00:30:50",
+  "min": 7.6729421,
+  "drive_id": "1zxAUlPqy11Z_6NP0GLRSGV-1Yqgkn5BB"
+ },
+ "m2": {
+  "plik": "Matematyka – skrócona metoda zero-jedynkowa (ćwiczenia 17.10).mp4",
+  "tytul": "Ćwiczenia 17.10: skrócona metoda — zakładam 0, szukam sprzeczności",
+  "zrodlo": "matematyka-2026-10-17-teams-1136 00:46:00–00:49:50",
+  "min": 2.7937754333333333,
+  "drive_id": "1X2l1DCA3Fs2JkzDTeNbl3cxrpeAGk5wf"
+ },
+ "m3": {
+  "plik": "Matematyka – działania na przedziałach (wykład 17.10).mp4",
+  "tytul": "Wykład 17.10: zadanie 7a — suma, iloczyn, różnice przedziałów",
+  "zrodlo": "matematyka-2026-10-17-teams-1307 00:23:16–00:31:30",
+  "min": 5.887525433333334,
+  "drive_id": "1NwM7VZ98F6U8vugN8847MEuCrgJgCPnO"
+ },
+ "m4": {
+  "plik": "Matematyka – własności relacji, zadanie z egzaminu (ćwiczenia 7.11).mp4",
+  "tytul": "Ćwiczenia 7.11: zeszłoroczny egzamin — trzy własności relacji x + y ≤ 7",
+  "zrodlo": "matematyka-2026-11-07-teams-1126 00:46:05–00:56:20",
+  "min": 5.642733766666667,
+  "drive_id": "1U24ZHK0f77EVhz9IM4avMAwTahJLtmMT"
+ },
+ "m5": {
+  "plik": "Matematyka – suriekcja, iniekcja, bijekcja (wykład 7.11).mp4",
+  "tytul": "Wykład 7.11: suriekcja, iniekcja, bijekcja",
+  "zrodlo": "matematyka-2026-11-07-teams-1303 00:05:00–00:11:00 + 00:19:00–00:24:45",
+  "min": 8.765650433333333,
+  "drive_id": "1VeJPUlILOeKAcbprPOBW4IDBQDNptMMa"
+ },
+ "m6": {
+  "plik": "Matematyka – granice, wyłączanie najwyższej potęgi (ćwiczenia 21.11).mp4",
+  "tytul": "Zajęcia 21.11: granice — wyłączamy najwyższą potęgę z mianownika",
+  "zrodlo": "matematyka-2026-11-21-teams-1119 01:47:40–01:55:10",
+  "min": 6.0135671,
+  "drive_id": "1uKPzi8VbL14kwVIR757E5ri85-LHeY09"
+ },
+ "m7": {
+  "plik": "Matematyka – szeregi, warunek konieczny i d'Alembert (wykład 5.12).mp4",
+  "tytul": "Wykład 5.12: szereg harmoniczny, d'Alembert, Cauchy",
+  "zrodlo": "matematyka-2026-12-05-teams-0946 00:00:00–00:06:30",
+  "min": 5.3791921,
+  "drive_id": "1fm-RJmPWoq_VXCRmzCxHJ-1VqREaQlNY"
+ },
+ "m8": {
+  "plik": "Matematyka – definicja pochodnej i styczna (wykład 5.12).mp4",
+  "tytul": "Wykład 5.12: iloraz różnicowy, Newton i Leibniz, styczna",
+  "zrodlo": "matematyka-2026-12-05-teams-0946 00:19:00–00:27:00",
+  "min": 6.456275433333333,
+  "drive_id": "1MBu1B3E0rZ97a9o6IxstlFwDeUzLLTee"
+ },
+ "m9": {
+  "plik": "Matematyka – pochodna iloczynu i funkcji złożonej (ćwiczenia 6.12).mp4",
+  "tytul": "Ćwiczenia 6.12: błąd z egzaminu, pochodna iloczynu, funkcja złożona",
+  "zrodlo": "matematyka-2026-12-06-teams-1123 00:13:25–00:14:05 + 01:10:30–01:16:30 + 01:18:40–01:23:00",
+  "min": 7.490650433333333,
+  "drive_id": "17du1b0pQPa6z7-mHNHIXfdVRXJUWw-2K"
+ }
+}
